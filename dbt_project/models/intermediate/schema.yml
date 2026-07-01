@@ -1,0 +1,60 @@
+version: 2
+
+models:
+  - name: int_enriched_tickets
+    description: >
+      Incremental model that enriches staged support tickets with Cortex AI functions.
+      Each ticket receives a sentiment score, an AI-classified category, and an extracted
+      topic. Uses merge strategy on ticket_id to handle late-arriving or reprocessed records.
+      This model feeds the marts layer and triggers the CDC stream for crisis ticket triage.
+    config:
+      materialized: incremental
+      unique_key: ticket_id
+      incremental_strategy: merge
+    columns:
+      - name: ticket_id
+        description: "Unique ticket identifier — primary key for merge strategy"
+        tests:
+          - not_null
+          - unique
+      - name: customer_id
+        description: "Customer who submitted the ticket"
+        tests:
+          - not_null
+      - name: raw_ticket_text
+        description: "Original unmodified ticket text from the customer"
+        tests:
+          - not_null
+      - name: ticket_created_at
+        description: "When the customer originally submitted the ticket"
+        tests:
+          - not_null
+      - name: support_channel
+        description: "Submission channel (email, chat, phone, web)"
+        tests:
+          - not_null
+      - name: ingested_at
+        description: "Snowpipe ingestion timestamp — used as incremental watermark"
+        tests:
+          - not_null
+      - name: sentiment_score
+        description: >
+          Sentiment polarity from SNOWFLAKE.CORTEX.SENTIMENT(). Range is approximately
+          -1.0 (very negative) to +1.0 (very positive). Used for crisis detection threshold.
+        tests:
+          - not_null
+          - dbt_utils.accepted_range:
+              min_value: -1
+              max_value: 1
+      - name: ticket_category
+        description: >
+          AI-classified category from SNOWFLAKE.CORTEX.CLASSIFY_TEXT().
+          One of: Billing Issue, Technical Bug, Account Cancellation, General Inquiry.
+        tests:
+          - not_null
+          - accepted_values:
+              values: ['Billing Issue', 'Technical Bug', 'Account Cancellation', 'General Inquiry']
+      - name: extracted_topic
+        description: >
+          Main issue or request topic extracted by SNOWFLAKE.CORTEX.EXTRACT_ANSWER().
+          May be NULL if the model cannot determine a clear topic.

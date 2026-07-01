@@ -1,0 +1,142 @@
+[
+  {
+    "ticket_id": "TKT-00419",
+    "user_id": "USR-73142",
+    "interaction_text": "Hello, I'm leaving for good. The data loss incident last week was the final straw. Cancel and delete all my data.",
+    "created_at": "2026-06-28T10:17:40Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00462",
+    "user_id": "USR-26827",
+    "interaction_text": "Is there a sandbox environment available for testing our integration before going to production?",
+    "created_at": "2026-06-28T10:38:38Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00216",
+    "user_id": "USR-26864",
+    "interaction_text": "Hello, Automated backups haven't run in 3 days. The last backup status shows 'unknown error'.",
+    "created_at": "2026-06-28T10:50:21Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00157",
+    "user_id": "USR-67640",
+    "interaction_text": "Hey there, The integration with Slack stopped working after you changed your OAuth flow last week.",
+    "created_at": "2026-06-28T11:40:19Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00122",
+    "user_id": "USR-80329",
+    "interaction_text": "The drag-and-drop interface doesn't work at all in Firefox. Only Chrome seems supported. Please help.",
+    "created_at": "2026-06-28T11:43:47Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00231",
+    "user_id": "USR-16880",
+    "interaction_text": "Hi, I'm furious and want to cancel. You removed the one feature I used daily without any warning or alternative. Thanks.",
+    "created_at": "2026-06-28T11:45:30Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00342",
+    "user_id": "USR-50620",
+    "interaction_text": "Hello, File uploads fail silently when the file size exceeds 5MB. No error message is shown.",
+    "created_at": "2026-06-28T12:13:51Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00358",
+    "user_id": "USR-86122",
+    "interaction_text": "I want to cancel. Honestly disappointed - the features promised on the roadmap never materialized.",
+    "created_at": "2026-06-28T12:40:52Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00363",
+    "user_id": "USR-29441",
+    "interaction_text": "Hi, Cancel my subscription right now. I've been a customer for 3 years and the quality has gone completely downhill. Regards.",
+    "created_at": "2026-06-28T14:22:25Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00037",
+    "user_id": "USR-16658",
+    "interaction_text": "Terminate my subscription. I explicitly asked not to be auto-renewed and you charged my card anyway. This is fraud. Please help.",
+    "created_at": "2026-06-28T14:53:17Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00323",
+    "user_id": "USR-69243",
+    "interaction_text": "Good morning, The report scheduler runs but generates blank PDFs. This started after your last deployment. Looking forward to your response.",
+    "created_at": "2026-06-28T14:56:49Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00442",
+    "user_id": "USR-77070",
+    "interaction_text": "Is there a sandbox environment available for testing our integration before going to production?",
+    "created_at": "2026-06-28T15:06:57Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00457",
+    "user_id": "USR-24945",
+    "interaction_text": "Hey there, Pagination is broken on the activity log. Page 2 shows the same records as page 1. This is urgent.",
+    "created_at": "2026-06-28T15:14:00Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00476",
+    "user_id": "USR-56934",
+    "interaction_text": "I'm leaving for good. The data loss incident last week was the final straw. Cancel and delete all my data.",
+    "created_at": "2026-06-28T15:20:33Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00184",
+    "user_id": "USR-27675",
+    "interaction_text": "What happens to my data if I downgrade from enterprise to the free tier?",
+    "created_at": "2026-06-28T15:29:02Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00142",
+    "user_id": "USR-58176",
+    "interaction_text": "Hey there, Can you explain why my monthly bill increased from $19 to $39 without any notification?",
+    "created_at": "2026-06-28T15:36:14Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00499",
+    "user_id": "USR-92132",
+    "interaction_text": "Hi, I'd like to understand how your data retention policy works after account deactivation. Please help.",
+    "created_at": "2026-06-28T15:57:01Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00387",
+    "user_id": "USR-59197",
+    "interaction_text": "Hey there, The drag-and-drop interface doesn't work at all in Firefox. Only Chrome seems supported.",
+    "created_at": "2026-06-28T16:50:55Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00426",
+    "user_id": "USR-75598",
+    "interaction_text": "Is there a way to export all my historical data before my contract renewal date? Thanks.",
+    "created_at": "2026-06-28T17:24:33Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00444",
+    "user_id": "USR-25191",
+    "interaction_text": "Hey there, Do you support SAML SSO integration with Azure Active Directory? Looking forward to your response.",
+    "created_at": "2026-06-28T17:56:02Z",
+    "channel": "email"
+  }
+]

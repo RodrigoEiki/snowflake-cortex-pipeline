@@ -1,0 +1,28 @@
+﻿name: 'help_desk_pipeline'
+version: '1.0.0'
+config-version: 2
+
+profile: 'help_desk'
+
+model-paths: ["models"]
+analysis-paths: ["analyses"]
+test-paths: ["tests"]
+seed-paths: ["seeds"]
+macro-paths: ["macros"]
+snapshot-paths: ["snapshots"]
+
+clean-targets:
+  - "target"
+  - "dbt_packages"
+
+models:
+  help_desk_pipeline:
+    staging:
+      +materialized: view
+      +schema: STAGING
+    intermediate:
+      +materialized: incremental
+      +schema: INTERMEDIATE
+    marts:
+      +materialized: table
+      +schema: MARTS

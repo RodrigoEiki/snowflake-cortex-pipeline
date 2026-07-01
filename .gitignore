@@ -1,0 +1,39 @@
+# dbt build artifacts
+dbt_project/target/
+dbt_project/logs/
+dbt_project/dbt_packages/
+
+# Root-level dbt logs (if dbt run from project root)
+logs/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# IDE / Editor
+.cursor/
+.vscode/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Snowflake CLI cache
+.snowflake/
+
+# Cortex Code session artifacts
+.cortex/
+.cortex_bootstrap.md
+
+# Secrets / credentials (never commit these)
+*.env
+.env.*
+profiles.yml
+credentials.json
+**/secrets.*

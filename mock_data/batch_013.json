@@ -1,0 +1,142 @@
+[
+  {
+    "ticket_id": "TKT-00212",
+    "user_id": "USR-50441",
+    "interaction_text": "The calendar widget shows dates in MM/DD format even though I set my locale to DD/MM. This is urgent.",
+    "created_at": "2026-06-22T01:25:32Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00158",
+    "user_id": "USR-70521",
+    "interaction_text": "I want to cancel. Honestly disappointed - the features promised on the roadmap never materialized. Please help.",
+    "created_at": "2026-06-22T02:23:53Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00075",
+    "user_id": "USR-33834",
+    "interaction_text": "The dashboard keeps crashing every time I try to export data to CSV. Error code 500. Regards.",
+    "created_at": "2026-06-22T08:51:16Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00255",
+    "user_id": "USR-62725",
+    "interaction_text": "Hi, Cancel my subscription right now. I've been a customer for 3 years and the quality has gone completely downhill.",
+    "created_at": "2026-06-22T09:13:48Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00088",
+    "user_id": "USR-87832",
+    "interaction_text": "Good morning, I was charged twice on my credit card for the same subscription renewal. Please refund the duplicate charge immediately. This is urgent.",
+    "created_at": "2026-06-22T09:14:18Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00446",
+    "user_id": "USR-62461",
+    "interaction_text": "Can you confirm whether your service is SOC 2 Type II compliant? We need this for our vendor assessment. Looking forward to your response.",
+    "created_at": "2026-06-22T09:24:44Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00279",
+    "user_id": "USR-84289",
+    "interaction_text": "Hi, What's the process for adding new team members to our organization account? Thanks.",
+    "created_at": "2026-06-22T09:59:04Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00430",
+    "user_id": "USR-66233",
+    "interaction_text": "Good morning, Payment via wire transfer was sent 5 days ago but my account still shows as past due. Looking forward to your response.",
+    "created_at": "2026-06-22T10:02:34Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00083",
+    "user_id": "USR-72746",
+    "interaction_text": "Hello, I was charged twice on my credit card for the same subscription renewal. Please refund the duplicate charge immediately. This is urgent.",
+    "created_at": "2026-06-22T10:03:16Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00437",
+    "user_id": "USR-64627",
+    "interaction_text": "I want to cancel my account immediately. Your service has been absolutely terrible and I'm done wasting my money.",
+    "created_at": "2026-06-22T10:35:16Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00127",
+    "user_id": "USR-38477",
+    "interaction_text": "How does the API rate limiting work? We're planning to scale our integration significantly. Regards.",
+    "created_at": "2026-06-22T11:15:54Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00208",
+    "user_id": "USR-30719",
+    "interaction_text": "The dark mode toggle breaks the CSS layout on every page. Text becomes invisible.",
+    "created_at": "2026-06-22T11:29:13Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00156",
+    "user_id": "USR-92306",
+    "interaction_text": "I requested a refund two weeks ago and still haven't received it back to my Visa card.",
+    "created_at": "2026-06-22T11:36:48Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00073",
+    "user_id": "USR-73372",
+    "interaction_text": "Hello, Your billing system charged my expired credit card somehow. How is that even possible?",
+    "created_at": "2026-06-22T11:46:37Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00093",
+    "user_id": "USR-32962",
+    "interaction_text": "Hello, I was charged twice on my credit card for the same subscription renewal. Please refund the duplicate charge immediately.",
+    "created_at": "2026-06-22T12:28:58Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00189",
+    "user_id": "USR-50173",
+    "interaction_text": "Hey there, The API endpoint /v2/users returns a 403 error even though my token has admin permissions. Please help.",
+    "created_at": "2026-06-22T13:27:10Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00297",
+    "user_id": "USR-88372",
+    "interaction_text": "Please process my cancellation. I've submitted three tickets about the same bug with zero resolution. This is urgent.",
+    "created_at": "2026-06-22T13:34:32Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00252",
+    "user_id": "USR-49107",
+    "interaction_text": "I want out. Your product used to be good but now it's bloated, slow, and overpriced. Cancel immediately.",
+    "created_at": "2026-06-22T14:34:27Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00484",
+    "user_id": "USR-13113",
+    "interaction_text": "Can you provide documentation on your webhook payload format for order events?",
+    "created_at": "2026-06-22T15:02:05Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00301",
+    "user_id": "USR-61266",
+    "interaction_text": "I want out. Your product used to be good but now it's bloated, slow, and overpriced. Cancel immediately. Regards.",
+    "created_at": "2026-06-22T15:37:44Z",
+    "channel": "phone"
+  }
+]

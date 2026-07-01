@@ -1,0 +1,142 @@
+[
+  {
+    "ticket_id": "TKT-00465",
+    "user_id": "USR-95208",
+    "interaction_text": "Hey there, I cancelled my subscription last month but was still charged this month on my debit card.",
+    "created_at": "2026-06-27T12:44:40Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00239",
+    "user_id": "USR-34219",
+    "interaction_text": "Good morning, The API endpoint /v2/users returns a 403 error even though my token has admin permissions.",
+    "created_at": "2026-06-27T12:59:15Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00168",
+    "user_id": "USR-91006",
+    "interaction_text": "Automated backups haven't run in 3 days. The last backup status shows 'unknown error'. Regards.",
+    "created_at": "2026-06-27T13:09:10Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00311",
+    "user_id": "USR-88174",
+    "interaction_text": "Good morning, I'm furious and want to cancel. You removed the one feature I used daily without any warning or alternative. Looking forward to your response.",
+    "created_at": "2026-06-27T13:27:11Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00204",
+    "user_id": "USR-45972",
+    "interaction_text": "Hi, How does the API rate limiting work? We're planning to scale our integration significantly.",
+    "created_at": "2026-06-27T13:39:34Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00068",
+    "user_id": "USR-58351",
+    "interaction_text": "I need to update my payment method to a new Mastercard but your portal keeps erroring out. Please help.",
+    "created_at": "2026-06-27T13:47:45Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00384",
+    "user_id": "USR-51879",
+    "interaction_text": "Hi, I see an unauthorized charge of $49.99 on my bank statement from your company. I never approved this. Regards.",
+    "created_at": "2026-06-27T14:05:52Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00498",
+    "user_id": "USR-24264",
+    "interaction_text": "Webhook notifications are arriving with 4-hour delays making our automation pipeline useless.",
+    "created_at": "2026-06-27T14:05:53Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00032",
+    "user_id": "USR-61876",
+    "interaction_text": "Hi, My corporate credit card was billed for a personal account. I need a refund to the Amex ending in 4521. Please help.",
+    "created_at": "2026-06-27T14:19:29Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00018",
+    "user_id": "USR-26483",
+    "interaction_text": "I need an itemized invoice for my accountant showing the breakdown of all charges this quarter.",
+    "created_at": "2026-06-27T14:35:10Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00492",
+    "user_id": "USR-25023",
+    "interaction_text": "Hello, I was promised a promotional rate of $9.99/month but I'm being charged the full $29.99. Thanks.",
+    "created_at": "2026-06-27T14:36:54Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00144",
+    "user_id": "USR-19120",
+    "interaction_text": "The search functionality returns zero results for queries that definitely have matches. Looking forward to your response.",
+    "created_at": "2026-06-27T15:01:05Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00259",
+    "user_id": "USR-59343",
+    "interaction_text": "End my subscription now. I'm tired of paying premium prices for what feels like a beta product. Please help.",
+    "created_at": "2026-06-27T15:30:15Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00209",
+    "user_id": "USR-62260",
+    "interaction_text": "Hey there, Cancel my entire team's accounts. We're migrating away because your uptime SLA is a joke. Regards.",
+    "created_at": "2026-06-27T15:32:35Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00315",
+    "user_id": "USR-47836",
+    "interaction_text": "Hi, The annual billing discount was not applied to my last invoice. I paid with bank transfer.",
+    "created_at": "2026-06-27T15:36:47Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00001",
+    "user_id": "USR-39256",
+    "interaction_text": "Hello, I want to cancel my account immediately. Your service has been absolutely terrible and I'm done wasting my money. Thanks.",
+    "created_at": "2026-06-27T15:43:47Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00249",
+    "user_id": "USR-63591",
+    "interaction_text": "Is there a sandbox environment available for testing our integration before going to production? Please help.",
+    "created_at": "2026-06-27T15:49:41Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00042",
+    "user_id": "USR-44970",
+    "interaction_text": "Good morning, My corporate credit card was billed for a personal account. I need a refund to the Amex ending in 4521. Thanks.",
+    "created_at": "2026-06-27T16:06:24Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00401",
+    "user_id": "USR-92211",
+    "interaction_text": "Good morning, I see an unauthorized charge of $49.99 on my bank statement from your company. I never approved this. Thanks.",
+    "created_at": "2026-06-27T16:16:20Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00362",
+    "user_id": "USR-21851",
+    "interaction_text": "Hello, The dark mode toggle breaks the CSS layout on every page. Text becomes invisible.",
+    "created_at": "2026-06-27T16:19:52Z",
+    "channel": "phone"
+  }
+]

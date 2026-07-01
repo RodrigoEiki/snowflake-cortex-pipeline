@@ -1,0 +1,142 @@
+[
+  {
+    "ticket_id": "TKT-00087",
+    "user_id": "USR-44687",
+    "interaction_text": "Hi, Please terminate my account. I found a competitor that actually works and costs half the price. Thanks.",
+    "created_at": "2026-06-19T05:15:11Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00336",
+    "user_id": "USR-46302",
+    "interaction_text": "What's the recommended approach for migrating from your legacy v1 API to v2? Thanks.",
+    "created_at": "2026-06-19T05:35:38Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00126",
+    "user_id": "USR-64379",
+    "interaction_text": "Good morning, Requesting immediate account termination. Your security breach exposed my clients' data and I cannot trust you.",
+    "created_at": "2026-06-19T06:31:39Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00438",
+    "user_id": "USR-65164",
+    "interaction_text": "Cancel everything. I've had it. Three billing errors in two months and nobody takes responsibility. Please help.",
+    "created_at": "2026-06-19T06:33:17Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00164",
+    "user_id": "USR-86380",
+    "interaction_text": "Hey there, I'd like to understand how your data retention policy works after account deactivation.",
+    "created_at": "2026-06-19T07:22:19Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00333",
+    "user_id": "USR-94092",
+    "interaction_text": "Good morning, I'd like to understand how your data retention policy works after account deactivation.",
+    "created_at": "2026-06-19T07:33:36Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00006",
+    "user_id": "USR-16006",
+    "interaction_text": "Hi, I want to cancel. Honestly disappointed - the features promised on the roadmap never materialized.",
+    "created_at": "2026-06-19T08:18:05Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00051",
+    "user_id": "USR-67954",
+    "interaction_text": "The integration with Slack stopped working after you changed your OAuth flow last week. This is urgent.",
+    "created_at": "2026-06-19T08:30:50Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00138",
+    "user_id": "USR-50963",
+    "interaction_text": "Hey there, Your mobile app freezes on the loading screen after the latest iOS update. Looking forward to your response.",
+    "created_at": "2026-06-19T09:09:43Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00296",
+    "user_id": "USR-28242",
+    "interaction_text": "Good morning, Is there a way to export all my historical data before my contract renewal date? This is urgent.",
+    "created_at": "2026-06-19T09:16:42Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00374",
+    "user_id": "USR-42487",
+    "interaction_text": "Data sync between mobile and desktop shows different values for the same metrics.",
+    "created_at": "2026-06-19T09:34:52Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00289",
+    "user_id": "USR-32227",
+    "interaction_text": "Hi, Requesting immediate account termination. Your security breach exposed my clients' data and I cannot trust you.",
+    "created_at": "2026-06-19T10:08:17Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00265",
+    "user_id": "USR-79946",
+    "interaction_text": "Good morning, I'm leaving for good. The data loss incident last week was the final straw. Cancel and delete all my data. This is urgent.",
+    "created_at": "2026-06-19T10:16:23Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00071",
+    "user_id": "USR-66148",
+    "interaction_text": "Hey there, What's the process for adding new team members to our organization account?",
+    "created_at": "2026-06-19T10:32:41Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00397",
+    "user_id": "USR-21233",
+    "interaction_text": "What's the process for adding new team members to our organization account?",
+    "created_at": "2026-06-19T10:34:26Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00306",
+    "user_id": "USR-93948",
+    "interaction_text": "I upgraded my plan mid-cycle but was charged the full amount instead of a prorated fee.",
+    "created_at": "2026-06-19T11:01:47Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00124",
+    "user_id": "USR-49608",
+    "interaction_text": "Data sync between mobile and desktop shows different values for the same metrics. This is urgent.",
+    "created_at": "2026-06-19T11:08:02Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00319",
+    "user_id": "USR-89988",
+    "interaction_text": "Hi, Is it possible to schedule a demo of the new analytics features for my management team? Regards.",
+    "created_at": "2026-06-19T11:39:08Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00201",
+    "user_id": "USR-71057",
+    "interaction_text": "My corporate credit card was billed for a personal account. I need a refund to the Amex ending in 4521. This is urgent.",
+    "created_at": "2026-06-19T12:08:56Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00422",
+    "user_id": "USR-39145",
+    "interaction_text": "Hi, I can't log into my account. The password reset email never arrives even though I've tried 10 times. Regards.",
+    "created_at": "2026-06-19T12:50:30Z",
+    "channel": "phone"
+  }
+]

@@ -1,0 +1,57 @@
+﻿version: 2
+
+sources:
+  - name: raw
+    database: HELP_DESK_DB
+    schema: RAW
+    description: "Raw ingestion layer managed exclusively by Snowpipe. No transformations applied."
+    tables:
+      - name: support_tickets_landing
+        description: "Append-only table fed by Snowpipe with raw JSON ticket payloads from the incoming_ticket_stage."
+        columns:
+          - name: metadata_file_name
+            description: "Source file name from stage"
+          - name: metadata_row_number
+            description: "Row number within the source file"
+          - name: ingested_at
+            description: "Timestamp when the record was ingested by Snowpipe"
+          - name: raw_payload
+            description: "Raw JSON VARIANT containing ticket_id, user_id, interaction_text, created_at, and channel"
+
+models:
+  - name: stg_support_logs
+    description: >
+      Staging model that flattens the raw VARIANT payload into typed columns.
+      Aliases user_id to customer_id and interaction_text to raw_ticket_text
+      for downstream consistency. Materialized as a view for zero storage overhead.
+    columns:
+      - name: ticket_id
+        description: "Unique ticket identifier extracted from raw_payload"
+        tests:
+          - not_null
+          - unique
+      - name: customer_id
+        description: "Customer identifier (aliased from user_id in raw payload)"
+        tests:
+          - not_null
+      - name: raw_ticket_text
+        description: "Full customer-submitted ticket text"
+        tests:
+          - not_null
+      - name: ticket_created_at
+        description: "Timestamp when the customer submitted the ticket"
+        tests:
+          - not_null
+      - name: support_channel
+        description: "Channel through which the ticket was submitted (email, chat, phone)"
+        tests:
+          - accepted_values:
+              values: ['email', 'chat', 'phone', 'web']
+      - name: metadata_file_name
+        description: "Source file name from Snowpipe ingestion"
+      - name: metadata_row_number
+        description: "Row position within the source batch file"
+      - name: ingested_at
+        description: "Snowpipe ingestion timestamp used for incremental processing"
+        tests:
+          - not_null

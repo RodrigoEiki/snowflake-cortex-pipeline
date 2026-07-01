@@ -1,0 +1,142 @@
+[
+  {
+    "ticket_id": "TKT-00235",
+    "user_id": "USR-47941",
+    "interaction_text": "I'm interested in your partnership program. Who should I contact for more details?",
+    "created_at": "2026-06-15T02:19:36Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00111",
+    "user_id": "USR-49251",
+    "interaction_text": "Please terminate my account. I found a competitor that actually works and costs half the price.",
+    "created_at": "2026-06-15T02:20:50Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00321",
+    "user_id": "USR-63948",
+    "interaction_text": "The annual billing discount was not applied to my last invoice. I paid with bank transfer.",
+    "created_at": "2026-06-15T04:17:55Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00027",
+    "user_id": "USR-62565",
+    "interaction_text": "I need an itemized invoice for my accountant showing the breakdown of all charges this quarter. Thanks.",
+    "created_at": "2026-06-15T04:24:00Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00151",
+    "user_id": "USR-70260",
+    "interaction_text": "Good morning, What's the process for adding new team members to our organization account?",
+    "created_at": "2026-06-15T05:20:36Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00135",
+    "user_id": "USR-19632",
+    "interaction_text": "Your mobile app freezes on the loading screen after the latest iOS update. This is urgent.",
+    "created_at": "2026-06-15T05:38:09Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00458",
+    "user_id": "USR-16000",
+    "interaction_text": "Hey there, Webhook notifications are arriving with 4-hour delays making our automation pipeline useless.",
+    "created_at": "2026-06-15T08:08:52Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00369",
+    "user_id": "USR-38143",
+    "interaction_text": "Memory usage spikes to 8GB when opening the analytics page with more than 1000 rows. Regards.",
+    "created_at": "2026-06-15T08:17:28Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00266",
+    "user_id": "USR-51973",
+    "interaction_text": "What happens to my data if I downgrade from enterprise to the free tier? This is urgent.",
+    "created_at": "2026-06-15T08:20:26Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00137",
+    "user_id": "USR-69186",
+    "interaction_text": "Hi, Can you explain why my monthly bill increased from $19 to $39 without any notification? Looking forward to your response.",
+    "created_at": "2026-06-15T08:21:52Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00357",
+    "user_id": "USR-15754",
+    "interaction_text": "Hello, I'd like to understand how your data retention policy works after account deactivation.",
+    "created_at": "2026-06-15T09:54:33Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00174",
+    "user_id": "USR-69130",
+    "interaction_text": "Payment via wire transfer was sent 5 days ago but my account still shows as past due. Thanks.",
+    "created_at": "2026-06-15T10:01:26Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00475",
+    "user_id": "USR-30146",
+    "interaction_text": "Your system accepted my coupon code but didn't apply the 30% discount to my PayPal charge.",
+    "created_at": "2026-06-15T10:03:49Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00411",
+    "user_id": "USR-16626",
+    "interaction_text": "Is it possible to schedule a demo of the new analytics features for my management team? This is urgent.",
+    "created_at": "2026-06-15T10:12:17Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00389",
+    "user_id": "USR-32296",
+    "interaction_text": "Can you explain why my monthly bill increased from $19 to $39 without any notification? Regards.",
+    "created_at": "2026-06-15T10:46:04Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00449",
+    "user_id": "USR-24802",
+    "interaction_text": "I'd like to understand how your data retention policy works after account deactivation. This is urgent.",
+    "created_at": "2026-06-15T11:02:04Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00404",
+    "user_id": "USR-55071",
+    "interaction_text": "Hello, Do you offer any educational discounts for university research departments?",
+    "created_at": "2026-06-15T11:24:41Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00218",
+    "user_id": "USR-89463",
+    "interaction_text": "Pagination is broken on the activity log. Page 2 shows the same records as page 1.",
+    "created_at": "2026-06-15T12:20:59Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00125",
+    "user_id": "USR-40775",
+    "interaction_text": "Pagination is broken on the activity log. Page 2 shows the same records as page 1.",
+    "created_at": "2026-06-15T12:24:29Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00370",
+    "user_id": "USR-64000",
+    "interaction_text": "Hello, I was promised a promotional rate of $9.99/month but I'm being charged the full $29.99. This is urgent.",
+    "created_at": "2026-06-15T13:03:05Z",
+    "channel": "chat"
+  }
+]

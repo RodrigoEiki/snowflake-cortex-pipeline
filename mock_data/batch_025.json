@@ -1,0 +1,142 @@
+[
+  {
+    "ticket_id": "TKT-00392",
+    "user_id": "USR-22571",
+    "interaction_text": "Hello, Webhook notifications are arriving with 4-hour delays making our automation pipeline useless. Thanks.",
+    "created_at": "2026-06-29T10:35:53Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00223",
+    "user_id": "USR-35006",
+    "interaction_text": "Is it possible to schedule a demo of the new analytics features for my management team?",
+    "created_at": "2026-06-29T11:26:09Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00488",
+    "user_id": "USR-96602",
+    "interaction_text": "Good morning, Your system accepted my coupon code but didn't apply the 30% discount to my PayPal charge. Looking forward to your response.",
+    "created_at": "2026-06-29T12:34:14Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00490",
+    "user_id": "USR-15475",
+    "interaction_text": "I want to cancel my account immediately. Your service has been absolutely terrible and I'm done wasting my money.",
+    "created_at": "2026-06-29T13:25:34Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00029",
+    "user_id": "USR-17492",
+    "interaction_text": "My PayPal payment failed but your system shows it as successful. I need this resolved ASAP. Regards.",
+    "created_at": "2026-06-29T13:32:58Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00055",
+    "user_id": "USR-70889",
+    "interaction_text": "Is it possible to schedule a demo of the new analytics features for my management team?",
+    "created_at": "2026-06-29T13:58:54Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00146",
+    "user_id": "USR-90981",
+    "interaction_text": "Cancel my subscription right now. I've been a customer for 3 years and the quality has gone completely downhill.",
+    "created_at": "2026-06-29T14:17:28Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00431",
+    "user_id": "USR-34979",
+    "interaction_text": "Hey there, I want to cancel my account immediately. Your service has been absolutely terrible and I'm done wasting my money.",
+    "created_at": "2026-06-29T14:40:46Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00283",
+    "user_id": "USR-52778",
+    "interaction_text": "Hey there, The API endpoint /v2/users returns a 403 error even though my token has admin permissions. Looking forward to your response.",
+    "created_at": "2026-06-29T14:50:28Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00107",
+    "user_id": "USR-69890",
+    "interaction_text": "What happens to my data if I downgrade from enterprise to the free tier?",
+    "created_at": "2026-06-29T15:26:55Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00304",
+    "user_id": "USR-49356",
+    "interaction_text": "Hey there, I need to cancel due to budget cuts. Your pricing tier doesn't offer anything suitable for small teams anymore.",
+    "created_at": "2026-06-29T16:07:01Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00349",
+    "user_id": "USR-10336",
+    "interaction_text": "Hi, Do you offer any educational discounts for university research departments?",
+    "created_at": "2026-06-29T17:00:15Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00415",
+    "user_id": "USR-77276",
+    "interaction_text": "Hello, Cancel everything. I've had it. Three billing errors in two months and nobody takes responsibility. Looking forward to your response.",
+    "created_at": "2026-06-29T17:49:43Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00069",
+    "user_id": "USR-85849",
+    "interaction_text": "Hello, Can you confirm whether your service is SOC 2 Type II compliant? We need this for our vendor assessment.",
+    "created_at": "2026-06-29T19:36:43Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00460",
+    "user_id": "USR-64325",
+    "interaction_text": "Hey there, I need to update my payment method to a new Mastercard but your portal keeps erroring out.",
+    "created_at": "2026-06-29T19:53:43Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00352",
+    "user_id": "USR-77603",
+    "interaction_text": "I can't log into my account. The password reset email never arrives even though I've tried 10 times. Thanks.",
+    "created_at": "2026-06-29T20:04:56Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00286",
+    "user_id": "USR-21995",
+    "interaction_text": "Hey there, Cancel my entire team's accounts. We're migrating away because your uptime SLA is a joke.",
+    "created_at": "2026-06-29T20:28:23Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00152",
+    "user_id": "USR-63088",
+    "interaction_text": "Hello, End my subscription now. I'm tired of paying premium prices for what feels like a beta product.",
+    "created_at": "2026-06-29T21:10:51Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00280",
+    "user_id": "USR-51220",
+    "interaction_text": "We're considering your platform for a 500-person rollout. Is there a volume licensing option?",
+    "created_at": "2026-06-29T21:37:09Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00116",
+    "user_id": "USR-48696",
+    "interaction_text": "Hey there, I upgraded my plan mid-cycle but was charged the full amount instead of a prorated fee. Please help.",
+    "created_at": "2026-06-29T22:42:25Z",
+    "channel": "chat"
+  }
+]

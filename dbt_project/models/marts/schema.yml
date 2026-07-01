@@ -1,0 +1,97 @@
+version: 2
+
+models:
+  - name: mart_daily_operational_metrics
+    description: >
+      Pre-aggregated hourly time-slice matrix for executive dashboards. Provides ticket
+      volume, average sentiment trends, and category breakdowns per hour. Consumed by
+      the Streamlit Executive Analytics tab. Materialized as a table for fast dashboard reads.
+    columns:
+      - name: metric_hour
+        description: "Hour-truncated timestamp representing the time bucket"
+        tests:
+          - not_null
+          - unique
+      - name: metric_date
+        description: "Day-truncated timestamp for date-level grouping"
+        tests:
+          - not_null
+      - name: ticket_count
+        description: "Total number of tickets received in this hour"
+        tests:
+          - not_null
+          - dbt_utils.accepted_range:
+              min_value: 0
+      - name: avg_sentiment
+        description: "Average sentiment score across all tickets in this hour"
+        tests:
+          - dbt_utils.accepted_range:
+              min_value: -1
+              max_value: 1
+      - name: crisis_ticket_count
+        description: "Count of Account Cancellation tickets with sentiment < -0.7 (crisis threshold)"
+        tests:
+          - not_null
+          - dbt_utils.accepted_range:
+              min_value: 0
+      - name: billing_issue_count
+        description: "Count of tickets classified as Billing Issue in this hour"
+        tests:
+          - not_null
+          - dbt_utils.accepted_range:
+              min_value: 0
+      - name: technical_bug_count
+        description: "Count of tickets classified as Technical Bug in this hour"
+        tests:
+          - not_null
+          - dbt_utils.accepted_range:
+              min_value: 0
+      - name: general_inquiry_count
+        description: "Count of tickets classified as General Inquiry in this hour"
+        tests:
+          - not_null
+          - dbt_utils.accepted_range:
+              min_value: 0
+
+  - name: mart_kb_semantic_index
+    description: >
+      Fully denormalized text records optimized for Cortex Search Service indexing.
+      Contains a concatenated searchable_text field combining ticket text, category,
+      and sentiment for semantic RAG lookups. Consumed by the Conversational Chat tab.
+    columns:
+      - name: ticket_id
+        description: "Unique ticket identifier"
+        tests:
+          - not_null
+          - unique
+      - name: customer_id
+        description: "Customer who submitted the ticket"
+        tests:
+          - not_null
+      - name: raw_ticket_text
+        description: "Original ticket text for display in search results"
+        tests:
+          - not_null
+      - name: ticket_category
+        description: "AI-classified category (Billing Issue, Technical Bug, Account Cancellation, General Inquiry)"
+        tests:
+          - not_null
+      - name: sentiment_score
+        description: "Cortex AI sentiment score for the ticket"
+        tests:
+          - not_null
+      - name: extracted_topic
+        description: "AI-extracted main topic of the ticket"
+      - name: support_channel
+        description: "Channel the ticket was submitted through"
+      - name: ticket_created_at
+        description: "Original ticket creation timestamp"
+        tests:
+          - not_null
+      - name: searchable_text
+        description: >
+          Concatenated field for Cortex Search indexing. Format:
+          raw_ticket_text | Category: X | Sentiment: Y.
+          This is the ON column for the HELPDESK_SEARCH_SERVICE.
+        tests:
+          - not_null

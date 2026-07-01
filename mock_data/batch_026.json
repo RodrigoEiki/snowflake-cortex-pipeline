@@ -1,0 +1,37 @@
+[
+  {
+    "ticket_id": "TKT-00501",
+    "user_id": "USR-70001",
+    "interaction_text": "Cancel my account immediately. Your platform has been nothing but problems for months and I refuse to pay another cent for this garbage service.",
+    "created_at": "2026-06-30T12:00:00Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00502",
+    "user_id": "USR-70002",
+    "interaction_text": "I am done. Cancel everything right now. The constant downtime has cost my business thousands of dollars and your support team is completely incompetent.",
+    "created_at": "2026-06-30T12:05:00Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00503",
+    "user_id": "USR-70003",
+    "interaction_text": "Terminate my subscription. You broke my entire workflow with your latest update and nobody on your team cares. I want a full refund immediately.",
+    "created_at": "2026-06-30T12:10:00Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00504",
+    "user_id": "USR-70004",
+    "interaction_text": "Hi, can you help me understand how to configure SSO for my team? We have about 50 users on Azure AD.",
+    "created_at": "2026-06-30T12:15:00Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00505",
+    "user_id": "USR-70005",
+    "interaction_text": "The export to CSV feature is timing out when I have more than 500 rows. This started after your last update.",
+    "created_at": "2026-06-30T12:20:00Z",
+    "channel": "chat"
+  }
+]

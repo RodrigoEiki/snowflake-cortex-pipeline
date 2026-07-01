@@ -1,0 +1,142 @@
+[
+  {
+    "ticket_id": "TKT-00416",
+    "user_id": "USR-39329",
+    "interaction_text": "File uploads fail silently when the file size exceeds 5MB. No error message is shown.",
+    "created_at": "2026-06-25T13:19:45Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00500",
+    "user_id": "USR-82298",
+    "interaction_text": "Hi, Please process my cancellation. I've submitted three tickets about the same bug with zero resolution.",
+    "created_at": "2026-06-25T13:34:30Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00240",
+    "user_id": "USR-53204",
+    "interaction_text": "I was promised a promotional rate of $9.99/month but I'm being charged the full $29.99. Please help.",
+    "created_at": "2026-06-25T13:36:00Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00493",
+    "user_id": "USR-19587",
+    "interaction_text": "We're considering your platform for a 500-person rollout. Is there a volume licensing option?",
+    "created_at": "2026-06-25T14:16:06Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00229",
+    "user_id": "USR-95979",
+    "interaction_text": "Hey there, Is there a way to export all my historical data before my contract renewal date? This is urgent.",
+    "created_at": "2026-06-25T15:13:12Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00182",
+    "user_id": "USR-58929",
+    "interaction_text": "Pagination is broken on the activity log. Page 2 shows the same records as page 1. Looking forward to your response.",
+    "created_at": "2026-06-25T15:22:50Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00080",
+    "user_id": "USR-73464",
+    "interaction_text": "Hi, Shut down my account. I'm beyond frustrated with the constant outages and zero communication from your team. Thanks.",
+    "created_at": "2026-06-25T15:48:33Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00065",
+    "user_id": "USR-59692",
+    "interaction_text": "Hey there, The dark mode toggle breaks the CSS layout on every page. Text becomes invisible. Regards.",
+    "created_at": "2026-06-25T15:53:26Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00487",
+    "user_id": "USR-23911",
+    "interaction_text": "Hey there, I'm cancelling because your last update broke everything I relied on. This is unacceptable and I want a full refund.",
+    "created_at": "2026-06-25T16:19:38Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00294",
+    "user_id": "USR-59290",
+    "interaction_text": "Hi, Cancel my account. The new UI redesign made the product unusable for my workflow. Terrible decision. Regards.",
+    "created_at": "2026-06-25T16:25:23Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00351",
+    "user_id": "USR-51934",
+    "interaction_text": "Hi, The integration with Slack stopped working after you changed your OAuth flow last week. Looking forward to your response.",
+    "created_at": "2026-06-25T16:36:23Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00393",
+    "user_id": "USR-21485",
+    "interaction_text": "Why am I being charged sales tax? My organization is tax-exempt and I provided documentation. Looking forward to your response.",
+    "created_at": "2026-06-25T16:40:38Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00043",
+    "user_id": "USR-55830",
+    "interaction_text": "Hi, Is it possible to schedule a demo of the new analytics features for my management team? This is urgent.",
+    "created_at": "2026-06-25T16:55:14Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00086",
+    "user_id": "USR-68028",
+    "interaction_text": "Good morning, The auto-renewal charged my credit card without sending the 30-day advance notice email. This is urgent.",
+    "created_at": "2026-06-25T17:27:19Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00176",
+    "user_id": "USR-15020",
+    "interaction_text": "What's the recommended approach for migrating from your legacy v1 API to v2?",
+    "created_at": "2026-06-25T19:30:44Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00170",
+    "user_id": "USR-41348",
+    "interaction_text": "Hi, Your system accepted my coupon code but didn't apply the 30% discount to my PayPal charge.",
+    "created_at": "2026-06-25T21:50:30Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00394",
+    "user_id": "USR-93648",
+    "interaction_text": "Hi, I was charged twice on my credit card for the same subscription renewal. Please refund the duplicate charge immediately.",
+    "created_at": "2026-06-25T22:30:54Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00020",
+    "user_id": "USR-42493",
+    "interaction_text": "The calendar widget shows dates in MM/DD format even though I set my locale to DD/MM.",
+    "created_at": "2026-06-26T04:01:37Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00254",
+    "user_id": "USR-41544",
+    "interaction_text": "Good morning, What's the process for adding new team members to our organization account?",
+    "created_at": "2026-06-26T04:38:02Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00017",
+    "user_id": "USR-50306",
+    "interaction_text": "The dashboard keeps crashing every time I try to export data to CSV. Error code 500. Regards.",
+    "created_at": "2026-06-26T04:56:36Z",
+    "channel": "email"
+  }
+]

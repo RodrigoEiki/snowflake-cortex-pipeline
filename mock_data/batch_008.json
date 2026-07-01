@@ -1,0 +1,142 @@
+[
+  {
+    "ticket_id": "TKT-00262",
+    "user_id": "USR-59436",
+    "interaction_text": "Two-factor authentication codes from the authenticator app are always rejected as expired. Please help.",
+    "created_at": "2026-06-19T13:02:55Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00114",
+    "user_id": "USR-47700",
+    "interaction_text": "The annual billing discount was not applied to my last invoice. I paid with bank transfer. This is urgent.",
+    "created_at": "2026-06-19T13:04:28Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00052",
+    "user_id": "USR-97012",
+    "interaction_text": "Hello, I see an unauthorized charge of $49.99 on my bank statement from your company. I never approved this.",
+    "created_at": "2026-06-19T13:05:52Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00284",
+    "user_id": "USR-34345",
+    "interaction_text": "Good morning, I'm disputing the overage charges on my account. The usage meter must be broken. Looking forward to your response.",
+    "created_at": "2026-06-19T13:24:05Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00031",
+    "user_id": "USR-64948",
+    "interaction_text": "I was promised a promotional rate of $9.99/month but I'm being charged the full $29.99.",
+    "created_at": "2026-06-19T13:33:20Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00494",
+    "user_id": "USR-26805",
+    "interaction_text": "Hey there, Cancel my account. The new UI redesign made the product unusable for my workflow. Terrible decision. Regards.",
+    "created_at": "2026-06-19T14:06:18Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00451",
+    "user_id": "USR-96993",
+    "interaction_text": "I want out. Your product used to be good but now it's bloated, slow, and overpriced. Cancel immediately. Regards.",
+    "created_at": "2026-06-19T14:09:53Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00299",
+    "user_id": "USR-83822",
+    "interaction_text": "I want to cancel. Honestly disappointed - the features promised on the roadmap never materialized.",
+    "created_at": "2026-06-19T14:25:48Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00258",
+    "user_id": "USR-55143",
+    "interaction_text": "Can you provide documentation on your webhook payload format for order events?",
+    "created_at": "2026-06-19T14:50:33Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00486",
+    "user_id": "USR-10773",
+    "interaction_text": "The drag-and-drop interface doesn't work at all in Firefox. Only Chrome seems supported.",
+    "created_at": "2026-06-19T15:04:48Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00028",
+    "user_id": "USR-82845",
+    "interaction_text": "Hello, Your system accepted my coupon code but didn't apply the 30% discount to my PayPal charge. Looking forward to your response.",
+    "created_at": "2026-06-19T15:09:12Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00278",
+    "user_id": "USR-66873",
+    "interaction_text": "Your billing system charged my expired credit card somehow. How is that even possible? This is urgent.",
+    "created_at": "2026-06-19T15:36:54Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00013",
+    "user_id": "USR-11504",
+    "interaction_text": "Hello, The dark mode toggle breaks the CSS layout on every page. Text becomes invisible.",
+    "created_at": "2026-06-19T15:43:56Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00497",
+    "user_id": "USR-27603",
+    "interaction_text": "Hello, End my subscription now. I'm tired of paying premium prices for what feels like a beta product. Regards.",
+    "created_at": "2026-06-19T15:56:30Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00334",
+    "user_id": "USR-37925",
+    "interaction_text": "Shut down my account. I'm beyond frustrated with the constant outages and zero communication from your team. Regards.",
+    "created_at": "2026-06-19T15:58:26Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00329",
+    "user_id": "USR-58738",
+    "interaction_text": "Hello, Why am I being charged sales tax? My organization is tax-exempt and I provided documentation.",
+    "created_at": "2026-06-19T18:10:03Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00489",
+    "user_id": "USR-49066",
+    "interaction_text": "Hello, Requesting immediate account termination. Your security breach exposed my clients' data and I cannot trust you.",
+    "created_at": "2026-06-19T18:50:55Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00298",
+    "user_id": "USR-87833",
+    "interaction_text": "Hey there, I can't log into my account. The password reset email never arrives even though I've tried 10 times.",
+    "created_at": "2026-06-19T19:06:49Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00048",
+    "user_id": "USR-19171",
+    "interaction_text": "Hey there, Cancel everything. I've had it. Three billing errors in two months and nobody takes responsibility. Looking forward to your response.",
+    "created_at": "2026-06-19T19:39:20Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00207",
+    "user_id": "USR-47967",
+    "interaction_text": "The dashboard keeps crashing every time I try to export data to CSV. Error code 500.",
+    "created_at": "2026-06-19T20:30:15Z",
+    "channel": "phone"
+  }
+]

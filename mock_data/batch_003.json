@@ -1,0 +1,142 @@
+[
+  {
+    "ticket_id": "TKT-00155",
+    "user_id": "USR-94599",
+    "interaction_text": "Hey there, Two-factor authentication codes from the authenticator app are always rejected as expired. Regards.",
+    "created_at": "2026-06-16T07:06:09Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00331",
+    "user_id": "USR-55032",
+    "interaction_text": "Your system accepted my coupon code but didn't apply the 30% discount to my PayPal charge.",
+    "created_at": "2026-06-16T07:55:27Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00100",
+    "user_id": "USR-94896",
+    "interaction_text": "Do you offer any educational discounts for university research departments?",
+    "created_at": "2026-06-16T07:59:45Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00447",
+    "user_id": "USR-17686",
+    "interaction_text": "Can you confirm whether your service is SOC 2 Type II compliant? We need this for our vendor assessment.",
+    "created_at": "2026-06-16T08:26:58Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00115",
+    "user_id": "USR-69878",
+    "interaction_text": "Good morning, Can I transfer ownership of my account to a colleague who is taking over my role? Please help.",
+    "created_at": "2026-06-16T09:24:54Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00322",
+    "user_id": "USR-52217",
+    "interaction_text": "Hi, I requested a refund two weeks ago and still haven't received it back to my Visa card.",
+    "created_at": "2026-06-16T09:53:43Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00379",
+    "user_id": "USR-78982",
+    "interaction_text": "I requested a refund two weeks ago and still haven't received it back to my Visa card.",
+    "created_at": "2026-06-16T10:04:23Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00007",
+    "user_id": "USR-93320",
+    "interaction_text": "Hello, I'm interested in your partnership program. Who should I contact for more details? This is urgent.",
+    "created_at": "2026-06-16T10:23:22Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00064",
+    "user_id": "USR-27786",
+    "interaction_text": "I want to cancel my account immediately. Your service has been absolutely terrible and I'm done wasting my money. Looking forward to your response.",
+    "created_at": "2026-06-16T11:03:16Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00452",
+    "user_id": "USR-76265",
+    "interaction_text": "What's the process for adding new team members to our organization account?",
+    "created_at": "2026-06-16T11:31:55Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00245",
+    "user_id": "USR-53007",
+    "interaction_text": "What regions are your data centers located in? We have GDPR requirements for EU data residency.",
+    "created_at": "2026-06-16T12:07:43Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00219",
+    "user_id": "USR-76494",
+    "interaction_text": "Hello, The drag-and-drop interface doesn't work at all in Firefox. Only Chrome seems supported. Regards.",
+    "created_at": "2026-06-16T12:31:45Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00414",
+    "user_id": "USR-31352",
+    "interaction_text": "Good morning, I was charged twice on my credit card for the same subscription renewal. Please refund the duplicate charge immediately.",
+    "created_at": "2026-06-16T13:13:54Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00348",
+    "user_id": "USR-75484",
+    "interaction_text": "Hey there, Your system accepted my coupon code but didn't apply the 30% discount to my PayPal charge.",
+    "created_at": "2026-06-16T13:23:10Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00015",
+    "user_id": "USR-23947",
+    "interaction_text": "The auto-renewal charged my credit card without sending the 30-day advance notice email.",
+    "created_at": "2026-06-16T13:53:40Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00271",
+    "user_id": "USR-28021",
+    "interaction_text": "What's the process for adding new team members to our organization account? Looking forward to your response.",
+    "created_at": "2026-06-16T14:04:45Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00407",
+    "user_id": "USR-74437",
+    "interaction_text": "Hello, I cancelled my subscription last month but was still charged this month on my debit card. Please help.",
+    "created_at": "2026-06-16T14:06:55Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00186",
+    "user_id": "USR-16265",
+    "interaction_text": "Hello, I need to update my payment method to a new Mastercard but your portal keeps erroring out. Regards.",
+    "created_at": "2026-06-16T14:17:07Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00150",
+    "user_id": "USR-83233",
+    "interaction_text": "Hi, I upgraded my plan mid-cycle but was charged the full amount instead of a prorated fee.",
+    "created_at": "2026-06-16T14:22:04Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00056",
+    "user_id": "USR-90301",
+    "interaction_text": "Hey there, The dark mode toggle breaks the CSS layout on every page. Text becomes invisible. This is urgent.",
+    "created_at": "2026-06-16T15:32:27Z",
+    "channel": "phone"
+  }
+]

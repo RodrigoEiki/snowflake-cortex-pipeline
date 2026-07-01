@@ -1,0 +1,142 @@
+[
+  {
+    "ticket_id": "TKT-00140",
+    "user_id": "USR-63845",
+    "interaction_text": "Hey there, I'm disputing the overage charges on my account. The usage meter must be broken.",
+    "created_at": "2026-06-24T17:48:27Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00372",
+    "user_id": "USR-73527",
+    "interaction_text": "Do you support SAML SSO integration with Azure Active Directory?",
+    "created_at": "2026-06-24T18:32:20Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00203",
+    "user_id": "USR-39552",
+    "interaction_text": "Your billing system charged my expired credit card somehow. How is that even possible? Regards.",
+    "created_at": "2026-06-24T20:33:57Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00471",
+    "user_id": "USR-99803",
+    "interaction_text": "Good morning, Please process my cancellation. I've submitted three tickets about the same bug with zero resolution. Looking forward to your response.",
+    "created_at": "2026-06-24T21:03:00Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00453",
+    "user_id": "USR-53371",
+    "interaction_text": "Hey there, I need an itemized invoice for my accountant showing the breakdown of all charges this quarter. Thanks.",
+    "created_at": "2026-06-25T03:14:35Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00257",
+    "user_id": "USR-49387",
+    "interaction_text": "Hi, File uploads fail silently when the file size exceeds 5MB. No error message is shown. Looking forward to your response.",
+    "created_at": "2026-06-25T04:37:56Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00423",
+    "user_id": "USR-33741",
+    "interaction_text": "Webhook notifications are arriving with 4-hour delays making our automation pipeline useless.",
+    "created_at": "2026-06-25T06:08:47Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00395",
+    "user_id": "USR-96643",
+    "interaction_text": "The drag-and-drop interface doesn't work at all in Firefox. Only Chrome seems supported. This is urgent.",
+    "created_at": "2026-06-25T06:34:24Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00474",
+    "user_id": "USR-82954",
+    "interaction_text": "Good morning, My PayPal payment failed but your system shows it as successful. I need this resolved ASAP. Please help.",
+    "created_at": "2026-06-25T07:37:54Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00128",
+    "user_id": "USR-62184",
+    "interaction_text": "Hey there, Why am I being charged sales tax? My organization is tax-exempt and I provided documentation.",
+    "created_at": "2026-06-25T08:07:54Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00417",
+    "user_id": "USR-70161",
+    "interaction_text": "Good morning, End my subscription now. I'm tired of paying premium prices for what feels like a beta product. Regards.",
+    "created_at": "2026-06-25T08:19:43Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00241",
+    "user_id": "USR-71000",
+    "interaction_text": "I want out. Your product used to be good but now it's bloated, slow, and overpriced. Cancel immediately.",
+    "created_at": "2026-06-25T08:43:32Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00300",
+    "user_id": "USR-22924",
+    "interaction_text": "Can you provide documentation on your webhook payload format for order events?",
+    "created_at": "2026-06-25T08:47:33Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00478",
+    "user_id": "USR-57290",
+    "interaction_text": "Hey there, I need to update my payment method to a new Mastercard but your portal keeps erroring out. Regards.",
+    "created_at": "2026-06-25T08:48:39Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00359",
+    "user_id": "USR-41034",
+    "interaction_text": "Good morning, My PayPal payment failed but your system shows it as successful. I need this resolved ASAP.",
+    "created_at": "2026-06-25T09:20:59Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00062",
+    "user_id": "USR-38760",
+    "interaction_text": "Hi, Automated backups haven't run in 3 days. The last backup status shows 'unknown error'. This is urgent.",
+    "created_at": "2026-06-25T11:01:24Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00425",
+    "user_id": "USR-86751",
+    "interaction_text": "Hey there, The integration with Slack stopped working after you changed your OAuth flow last week. Please help.",
+    "created_at": "2026-06-25T11:07:30Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00290",
+    "user_id": "USR-66973",
+    "interaction_text": "I requested a refund two weeks ago and still haven't received it back to my Visa card.",
+    "created_at": "2026-06-25T11:30:50Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00213",
+    "user_id": "USR-16624",
+    "interaction_text": "Hey there, What regions are your data centers located in? We have GDPR requirements for EU data residency.",
+    "created_at": "2026-06-25T12:56:53Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00226",
+    "user_id": "USR-42311",
+    "interaction_text": "Terminate my subscription. I explicitly asked not to be auto-renewed and you charged my card anyway. This is fraud. Thanks.",
+    "created_at": "2026-06-25T13:14:19Z",
+    "channel": "chat"
+  }
+]

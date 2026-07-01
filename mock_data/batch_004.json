@@ -1,0 +1,142 @@
+[
+  {
+    "ticket_id": "TKT-00318",
+    "user_id": "USR-55688",
+    "interaction_text": "What's the process for adding new team members to our organization account? Please help.",
+    "created_at": "2026-06-16T16:28:55Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00263",
+    "user_id": "USR-37379",
+    "interaction_text": "Hi, I'm disputing the overage charges on my account. The usage meter must be broken. This is urgent.",
+    "created_at": "2026-06-16T18:19:58Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00413",
+    "user_id": "USR-31432",
+    "interaction_text": "Hey there, I need an itemized invoice for my accountant showing the breakdown of all charges this quarter. Regards.",
+    "created_at": "2026-06-16T18:47:53Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00250",
+    "user_id": "USR-68790",
+    "interaction_text": "Hey there, End my subscription now. I'm tired of paying premium prices for what feels like a beta product. Looking forward to your response.",
+    "created_at": "2026-06-16T19:24:24Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00316",
+    "user_id": "USR-81186",
+    "interaction_text": "Your mobile app freezes on the loading screen after the latest iOS update. Please help.",
+    "created_at": "2026-06-16T23:34:52Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00246",
+    "user_id": "USR-68390",
+    "interaction_text": "Cancel my account. The new UI redesign made the product unusable for my workflow. Terrible decision.",
+    "created_at": "2026-06-17T03:08:32Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00335",
+    "user_id": "USR-28351",
+    "interaction_text": "Cancel everything. I've had it. Three billing errors in two months and nobody takes responsibility.",
+    "created_at": "2026-06-17T07:46:24Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00173",
+    "user_id": "USR-20993",
+    "interaction_text": "I'm furious and want to cancel. You removed the one feature I used daily without any warning or alternative. Please help.",
+    "created_at": "2026-06-17T08:28:57Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00154",
+    "user_id": "USR-53655",
+    "interaction_text": "Hey there, Webhook notifications are arriving with 4-hour delays making our automation pipeline useless. Thanks.",
+    "created_at": "2026-06-17T08:32:40Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00131",
+    "user_id": "USR-42853",
+    "interaction_text": "I requested a refund two weeks ago and still haven't received it back to my Visa card.",
+    "created_at": "2026-06-17T08:42:55Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00429",
+    "user_id": "USR-85534",
+    "interaction_text": "Hi, The annual billing discount was not applied to my last invoice. I paid with bank transfer.",
+    "created_at": "2026-06-17T08:50:48Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00057",
+    "user_id": "USR-43972",
+    "interaction_text": "The search functionality returns zero results for queries that definitely have matches. This is urgent.",
+    "created_at": "2026-06-17T09:40:17Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00120",
+    "user_id": "USR-73156",
+    "interaction_text": "The report scheduler runs but generates blank PDFs. This started after your last deployment. Please help.",
+    "created_at": "2026-06-17T09:55:21Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00004",
+    "user_id": "USR-38221",
+    "interaction_text": "Hello, Cancel my entire team's accounts. We're migrating away because your uptime SLA is a joke.",
+    "created_at": "2026-06-17T10:05:24Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00118",
+    "user_id": "USR-50492",
+    "interaction_text": "I demand to cancel and get a refund for this month. Your support team has ignored me for 2 weeks straight.",
+    "created_at": "2026-06-17T11:37:23Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00147",
+    "user_id": "USR-38255",
+    "interaction_text": "Good morning, The dark mode toggle breaks the CSS layout on every page. Text becomes invisible. Please help.",
+    "created_at": "2026-06-17T12:22:27Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00243",
+    "user_id": "USR-71712",
+    "interaction_text": "Good morning, SQL queries in the editor timeout after 30 seconds even for simple SELECT statements.",
+    "created_at": "2026-06-17T12:42:52Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00454",
+    "user_id": "USR-68220",
+    "interaction_text": "Data sync between mobile and desktop shows different values for the same metrics. This is urgent.",
+    "created_at": "2026-06-17T13:05:54Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00104",
+    "user_id": "USR-82340",
+    "interaction_text": "Hey there, Pagination is broken on the activity log. Page 2 shows the same records as page 1. Regards.",
+    "created_at": "2026-06-17T13:29:59Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00206",
+    "user_id": "USR-94076",
+    "interaction_text": "I was charged twice on my credit card for the same subscription renewal. Please refund the duplicate charge immediately.",
+    "created_at": "2026-06-17T13:41:13Z",
+    "channel": "phone"
+  }
+]

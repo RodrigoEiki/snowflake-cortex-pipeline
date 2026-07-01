@@ -1,0 +1,142 @@
+[
+  {
+    "ticket_id": "TKT-00244",
+    "user_id": "USR-57419",
+    "interaction_text": "Is there a way to export all my historical data before my contract renewal date?",
+    "created_at": "2026-06-28T19:07:03Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00261",
+    "user_id": "USR-94765",
+    "interaction_text": "Hi, The report scheduler runs but generates blank PDFs. This started after your last deployment. Regards.",
+    "created_at": "2026-06-28T19:54:23Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00096",
+    "user_id": "USR-52372",
+    "interaction_text": "Hey there, I see an unauthorized charge of $49.99 on my bank statement from your company. I never approved this. Please help.",
+    "created_at": "2026-06-28T21:25:55Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00220",
+    "user_id": "USR-98317",
+    "interaction_text": "Hey there, I was charged twice on my credit card for the same subscription renewal. Please refund the duplicate charge immediately. Regards.",
+    "created_at": "2026-06-28T22:37:19Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00198",
+    "user_id": "USR-39391",
+    "interaction_text": "Hey there, Shut down my account. I'm beyond frustrated with the constant outages and zero communication from your team.",
+    "created_at": "2026-06-28T22:50:08Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00441",
+    "user_id": "USR-40737",
+    "interaction_text": "Two-factor authentication codes from the authenticator app are always rejected as expired. Regards.",
+    "created_at": "2026-06-29T00:05:58Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00134",
+    "user_id": "USR-94323",
+    "interaction_text": "Hello, What's the process for adding new team members to our organization account? This is urgent.",
+    "created_at": "2026-06-29T04:30:54Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00365",
+    "user_id": "USR-25919",
+    "interaction_text": "Your system accepted my coupon code but didn't apply the 30% discount to my PayPal charge.",
+    "created_at": "2026-06-29T04:49:14Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00443",
+    "user_id": "USR-70853",
+    "interaction_text": "Hello, I need to cancel due to budget cuts. Your pricing tier doesn't offer anything suitable for small teams anymore. Please help.",
+    "created_at": "2026-06-29T06:11:55Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00330",
+    "user_id": "USR-22475",
+    "interaction_text": "Good morning, I want out. Your product used to be good but now it's bloated, slow, and overpriced. Cancel immediately.",
+    "created_at": "2026-06-29T08:04:08Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00377",
+    "user_id": "USR-21830",
+    "interaction_text": "The search functionality returns zero results for queries that definitely have matches.",
+    "created_at": "2026-06-29T09:14:01Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00355",
+    "user_id": "USR-63744",
+    "interaction_text": "Is it possible to schedule a demo of the new analytics features for my management team?",
+    "created_at": "2026-06-29T09:22:40Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00288",
+    "user_id": "USR-60493",
+    "interaction_text": "I'm disputing the overage charges on my account. The usage meter must be broken. Regards.",
+    "created_at": "2026-06-29T09:24:49Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00396",
+    "user_id": "USR-68428",
+    "interaction_text": "Hey there, The drag-and-drop interface doesn't work at all in Firefox. Only Chrome seems supported.",
+    "created_at": "2026-06-29T09:29:16Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00053",
+    "user_id": "USR-13201",
+    "interaction_text": "Hi, I want out. Your product used to be good but now it's bloated, slow, and overpriced. Cancel immediately.",
+    "created_at": "2026-06-29T09:30:39Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00412",
+    "user_id": "USR-99282",
+    "interaction_text": "Good morning, How do I configure custom roles and permissions for different departments in my org?",
+    "created_at": "2026-06-29T09:31:38Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00496",
+    "user_id": "USR-32103",
+    "interaction_text": "Hey there, Why am I being charged sales tax? My organization is tax-exempt and I provided documentation. Looking forward to your response.",
+    "created_at": "2026-06-29T09:50:14Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00177",
+    "user_id": "USR-20384",
+    "interaction_text": "Is there a sandbox environment available for testing our integration before going to production?",
+    "created_at": "2026-06-29T09:53:09Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00021",
+    "user_id": "USR-92719",
+    "interaction_text": "I was promised a promotional rate of $9.99/month but I'm being charged the full $29.99.",
+    "created_at": "2026-06-29T09:57:02Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00105",
+    "user_id": "USR-63841",
+    "interaction_text": "Good morning, Is it possible to schedule a demo of the new analytics features for my management team? Thanks.",
+    "created_at": "2026-06-29T10:30:45Z",
+    "channel": "chat"
+  }
+]

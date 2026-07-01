@@ -1,0 +1,142 @@
+[
+  {
+    "ticket_id": "TKT-00313",
+    "user_id": "USR-27895",
+    "interaction_text": "Why am I being charged sales tax? My organization is tax-exempt and I provided documentation. This is urgent.",
+    "created_at": "2026-06-26T16:35:32Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00376",
+    "user_id": "USR-83807",
+    "interaction_text": "Hey there, I want to cancel my account immediately. Your service has been absolutely terrible and I'm done wasting my money.",
+    "created_at": "2026-06-26T16:51:56Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00129",
+    "user_id": "USR-53713",
+    "interaction_text": "I need to update my payment method to a new Mastercard but your portal keeps erroring out.",
+    "created_at": "2026-06-26T23:50:36Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00467",
+    "user_id": "USR-59921",
+    "interaction_text": "How do I configure custom roles and permissions for different departments in my org?",
+    "created_at": "2026-06-27T03:03:12Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00314",
+    "user_id": "USR-74054",
+    "interaction_text": "Good morning, Pagination is broken on the activity log. Page 2 shows the same records as page 1. This is urgent.",
+    "created_at": "2026-06-27T05:01:50Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00167",
+    "user_id": "USR-28030",
+    "interaction_text": "Hi, Pagination is broken on the activity log. Page 2 shows the same records as page 1. Thanks.",
+    "created_at": "2026-06-27T05:54:50Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00403",
+    "user_id": "USR-64321",
+    "interaction_text": "Good morning, The dashboard keeps crashing every time I try to export data to CSV. Error code 500.",
+    "created_at": "2026-06-27T07:37:37Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00382",
+    "user_id": "USR-48602",
+    "interaction_text": "Good morning, Your billing system charged my expired credit card somehow. How is that even possible? Please help.",
+    "created_at": "2026-06-27T08:00:44Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00312",
+    "user_id": "USR-47858",
+    "interaction_text": "Shut down my account. I'm beyond frustrated with the constant outages and zero communication from your team. This is urgent.",
+    "created_at": "2026-06-27T08:53:28Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00132",
+    "user_id": "USR-12068",
+    "interaction_text": "Hi, Why am I being charged sales tax? My organization is tax-exempt and I provided documentation. Regards.",
+    "created_at": "2026-06-27T09:08:47Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00025",
+    "user_id": "USR-65296",
+    "interaction_text": "I'm disputing the overage charges on my account. The usage meter must be broken.",
+    "created_at": "2026-06-27T09:15:55Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00375",
+    "user_id": "USR-32768",
+    "interaction_text": "Good morning, I was promised a promotional rate of $9.99/month but I'm being charged the full $29.99. Regards.",
+    "created_at": "2026-06-27T09:20:51Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00143",
+    "user_id": "USR-13794",
+    "interaction_text": "We're considering your platform for a 500-person rollout. Is there a volume licensing option? Please help.",
+    "created_at": "2026-06-27T09:48:19Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00253",
+    "user_id": "USR-55371",
+    "interaction_text": "Hi, Data sync between mobile and desktop shows different values for the same metrics. This is urgent.",
+    "created_at": "2026-06-27T09:59:56Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00145",
+    "user_id": "USR-54681",
+    "interaction_text": "Good morning, The drag-and-drop interface doesn't work at all in Firefox. Only Chrome seems supported. This is urgent.",
+    "created_at": "2026-06-27T10:46:20Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00285",
+    "user_id": "USR-45123",
+    "interaction_text": "I was promised a promotional rate of $9.99/month but I'm being charged the full $29.99.",
+    "created_at": "2026-06-27T10:50:40Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00008",
+    "user_id": "USR-42087",
+    "interaction_text": "I'm cancelling because your last update broke everything I relied on. This is unacceptable and I want a full refund.",
+    "created_at": "2026-06-27T11:17:59Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00014",
+    "user_id": "USR-66985",
+    "interaction_text": "What's the recommended approach for migrating from your legacy v1 API to v2? Please help.",
+    "created_at": "2026-06-27T11:46:56Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00345",
+    "user_id": "USR-11487",
+    "interaction_text": "Please terminate my account. I found a competitor that actually works and costs half the price.",
+    "created_at": "2026-06-27T12:22:33Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00187",
+    "user_id": "USR-54438",
+    "interaction_text": "The drag-and-drop interface doesn't work at all in Firefox. Only Chrome seems supported. Looking forward to your response.",
+    "created_at": "2026-06-27T12:31:23Z",
+    "channel": "phone"
+  }
+]

@@ -1,0 +1,142 @@
+[
+  {
+    "ticket_id": "TKT-00410",
+    "user_id": "USR-78719",
+    "interaction_text": "Good morning, The calendar widget shows dates in MM/DD format even though I set my locale to DD/MM.",
+    "created_at": "2026-06-15T13:11:12Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00113",
+    "user_id": "USR-75230",
+    "interaction_text": "Good morning, I see an unauthorized charge of $49.99 on my bank statement from your company. I never approved this. Thanks.",
+    "created_at": "2026-06-15T13:14:29Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00211",
+    "user_id": "USR-52917",
+    "interaction_text": "Hi, Can you provide documentation on your webhook payload format for order events?",
+    "created_at": "2026-06-15T13:20:12Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00328",
+    "user_id": "USR-27290",
+    "interaction_text": "Good morning, The dashboard keeps crashing every time I try to export data to CSV. Error code 500. Thanks.",
+    "created_at": "2026-06-15T14:10:55Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00035",
+    "user_id": "USR-49240",
+    "interaction_text": "I'm furious and want to cancel. You removed the one feature I used daily without any warning or alternative.",
+    "created_at": "2026-06-15T14:56:08Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00480",
+    "user_id": "USR-59987",
+    "interaction_text": "Is it possible to schedule a demo of the new analytics features for my management team? Regards.",
+    "created_at": "2026-06-15T16:07:24Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00373",
+    "user_id": "USR-13840",
+    "interaction_text": "Hey there, I was charged twice on my credit card for the same subscription renewal. Please refund the duplicate charge immediately. Thanks.",
+    "created_at": "2026-06-15T16:17:03Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00047",
+    "user_id": "USR-78146",
+    "interaction_text": "Good morning, My PayPal payment failed but your system shows it as successful. I need this resolved ASAP.",
+    "created_at": "2026-06-15T16:43:46Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00234",
+    "user_id": "USR-64773",
+    "interaction_text": "Requesting immediate account termination. Your security breach exposed my clients' data and I cannot trust you.",
+    "created_at": "2026-06-15T16:59:58Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00399",
+    "user_id": "USR-61747",
+    "interaction_text": "Hello, Is there a sandbox environment available for testing our integration before going to production?",
+    "created_at": "2026-06-15T17:02:32Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00367",
+    "user_id": "USR-22055",
+    "interaction_text": "What regions are your data centers located in? We have GDPR requirements for EU data residency.",
+    "created_at": "2026-06-15T17:51:21Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00202",
+    "user_id": "USR-75911",
+    "interaction_text": "Shut down my account. I'm beyond frustrated with the constant outages and zero communication from your team. Looking forward to your response.",
+    "created_at": "2026-06-15T17:53:07Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00010",
+    "user_id": "USR-61856",
+    "interaction_text": "Hi, My corporate credit card was billed for a personal account. I need a refund to the Amex ending in 4521. This is urgent.",
+    "created_at": "2026-06-15T19:29:09Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00045",
+    "user_id": "USR-25118",
+    "interaction_text": "Hey there, Please process my cancellation. I've submitted three tickets about the same bug with zero resolution.",
+    "created_at": "2026-06-15T21:11:37Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00009",
+    "user_id": "USR-40021",
+    "interaction_text": "Hey there, I want out. Your product used to be good but now it's bloated, slow, and overpriced. Cancel immediately.",
+    "created_at": "2026-06-16T02:20:25Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00409",
+    "user_id": "USR-59009",
+    "interaction_text": "Can you provide documentation on your webhook payload format for order events?",
+    "created_at": "2026-06-16T03:50:10Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00044",
+    "user_id": "USR-46517",
+    "interaction_text": "Good morning, I need to update my payment method to a new Mastercard but your portal keeps erroring out. Regards.",
+    "created_at": "2026-06-16T04:49:17Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00468",
+    "user_id": "USR-29192",
+    "interaction_text": "Hello, Can you confirm whether your service is SOC 2 Type II compliant? We need this for our vendor assessment. Please help.",
+    "created_at": "2026-06-16T04:50:18Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00196",
+    "user_id": "USR-27790",
+    "interaction_text": "Hi, Is there a sandbox environment available for testing our integration before going to production?",
+    "created_at": "2026-06-16T05:11:57Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00090",
+    "user_id": "USR-44816",
+    "interaction_text": "Hi, Automated backups haven't run in 3 days. The last backup status shows 'unknown error'.",
+    "created_at": "2026-06-16T07:03:10Z",
+    "channel": "chat"
+  }
+]

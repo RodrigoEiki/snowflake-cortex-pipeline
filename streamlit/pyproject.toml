@@ -1,0 +1,6 @@
+[project]
+name = "help-desk-app"
+version = "1.0.0"
+description = "Help Desk Operations Center"
+requires-python = ">=3.11"
+dependencies = []

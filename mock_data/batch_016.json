@@ -1,0 +1,142 @@
+[
+  {
+    "ticket_id": "TKT-00175",
+    "user_id": "USR-20696",
+    "interaction_text": "Hi, SQL queries in the editor timeout after 30 seconds even for simple SELECT statements. Looking forward to your response.",
+    "created_at": "2026-06-24T08:20:59Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00061",
+    "user_id": "USR-10772",
+    "interaction_text": "Good morning, Can you explain how the enterprise plan differs from the business plan? I'm evaluating options for my team. This is urgent.",
+    "created_at": "2026-06-24T09:24:54Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00034",
+    "user_id": "USR-42018",
+    "interaction_text": "Hey there, File uploads fail silently when the file size exceeds 5MB. No error message is shown.",
+    "created_at": "2026-06-24T09:28:53Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00308",
+    "user_id": "USR-34505",
+    "interaction_text": "Is there a way to export all my historical data before my contract renewal date?",
+    "created_at": "2026-06-24T10:29:07Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00193",
+    "user_id": "USR-58623",
+    "interaction_text": "What's the process for adding new team members to our organization account? This is urgent.",
+    "created_at": "2026-06-24T11:04:36Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00094",
+    "user_id": "USR-71605",
+    "interaction_text": "Payment via wire transfer was sent 5 days ago but my account still shows as past due.",
+    "created_at": "2026-06-24T11:20:42Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00361",
+    "user_id": "USR-71086",
+    "interaction_text": "Can you explain why my monthly bill increased from $19 to $39 without any notification? This is urgent.",
+    "created_at": "2026-06-24T11:34:22Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00199",
+    "user_id": "USR-85009",
+    "interaction_text": "Hey there, Can you explain how the enterprise plan differs from the business plan? I'm evaluating options for my team.",
+    "created_at": "2026-06-24T11:35:08Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00078",
+    "user_id": "USR-79588",
+    "interaction_text": "SQL queries in the editor timeout after 30 seconds even for simple SELECT statements.",
+    "created_at": "2026-06-24T11:47:35Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00479",
+    "user_id": "USR-97679",
+    "interaction_text": "Automated backups haven't run in 3 days. The last backup status shows 'unknown error'.",
+    "created_at": "2026-06-24T11:57:41Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00215",
+    "user_id": "USR-35513",
+    "interaction_text": "The drag-and-drop interface doesn't work at all in Firefox. Only Chrome seems supported.",
+    "created_at": "2026-06-24T13:04:24Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00495",
+    "user_id": "USR-69067",
+    "interaction_text": "Hey there, I need to update my payment method to a new Mastercard but your portal keeps erroring out. This is urgent.",
+    "created_at": "2026-06-24T13:19:44Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00225",
+    "user_id": "USR-79878",
+    "interaction_text": "The integration with Slack stopped working after you changed your OAuth flow last week. This is urgent.",
+    "created_at": "2026-06-24T13:43:49Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00183",
+    "user_id": "USR-15811",
+    "interaction_text": "Hey there, Your mobile app freezes on the loading screen after the latest iOS update.",
+    "created_at": "2026-06-24T13:52:41Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00324",
+    "user_id": "USR-73968",
+    "interaction_text": "Hey there, The report scheduler runs but generates blank PDFs. This started after your last deployment. This is urgent.",
+    "created_at": "2026-06-24T13:55:49Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00169",
+    "user_id": "USR-63852",
+    "interaction_text": "Can you confirm whether your service is SOC 2 Type II compliant? We need this for our vendor assessment.",
+    "created_at": "2026-06-24T14:15:28Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00440",
+    "user_id": "USR-36433",
+    "interaction_text": "Hello, Two-factor authentication codes from the authenticator app are always rejected as expired.",
+    "created_at": "2026-06-24T14:18:10Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00072",
+    "user_id": "USR-66822",
+    "interaction_text": "Payment via wire transfer was sent 5 days ago but my account still shows as past due.",
+    "created_at": "2026-06-24T14:53:29Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00130",
+    "user_id": "USR-40539",
+    "interaction_text": "Hi, I'm disputing the overage charges on my account. The usage meter must be broken. Thanks.",
+    "created_at": "2026-06-24T15:50:57Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00456",
+    "user_id": "USR-54676",
+    "interaction_text": "Hi, Can I transfer ownership of my account to a colleague who is taking over my role? This is urgent.",
+    "created_at": "2026-06-24T16:52:14Z",
+    "channel": "chat"
+  }
+]

@@ -1,0 +1,142 @@
+[
+  {
+    "ticket_id": "TKT-00172",
+    "user_id": "USR-94040",
+    "interaction_text": "Hello, I'd like to understand how your data retention policy works after account deactivation.",
+    "created_at": "2026-06-22T17:35:59Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00421",
+    "user_id": "USR-95904",
+    "interaction_text": "The integration with Slack stopped working after you changed your OAuth flow last week.",
+    "created_at": "2026-06-22T23:16:58Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00354",
+    "user_id": "USR-87554",
+    "interaction_text": "Is it possible to schedule a demo of the new analytics features for my management team? Regards.",
+    "created_at": "2026-06-22T23:49:12Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00273",
+    "user_id": "USR-82305",
+    "interaction_text": "I want to cancel my account immediately. Your service has been absolutely terrible and I'm done wasting my money.",
+    "created_at": "2026-06-23T00:33:46Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00405",
+    "user_id": "USR-46099",
+    "interaction_text": "Cancel my account. The new UI redesign made the product unusable for my workflow. Terrible decision.",
+    "created_at": "2026-06-23T07:38:43Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00325",
+    "user_id": "USR-80048",
+    "interaction_text": "Hey there, Your system accepted my coupon code but didn't apply the 30% discount to my PayPal charge.",
+    "created_at": "2026-06-23T08:27:52Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00247",
+    "user_id": "USR-12853",
+    "interaction_text": "I can't log into my account. The password reset email never arrives even though I've tried 10 times. Please help.",
+    "created_at": "2026-06-23T09:00:47Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00190",
+    "user_id": "USR-90589",
+    "interaction_text": "The dark mode toggle breaks the CSS layout on every page. Text becomes invisible. Regards.",
+    "created_at": "2026-06-23T09:50:03Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00011",
+    "user_id": "USR-86484",
+    "interaction_text": "Hello, I'm disputing the overage charges on my account. The usage meter must be broken. Looking forward to your response.",
+    "created_at": "2026-06-23T10:08:32Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00277",
+    "user_id": "USR-63120",
+    "interaction_text": "I'm cancelling because your last update broke everything I relied on. This is unacceptable and I want a full refund.",
+    "created_at": "2026-06-23T10:30:03Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00485",
+    "user_id": "USR-43901",
+    "interaction_text": "The annual billing discount was not applied to my last invoice. I paid with bank transfer. Thanks.",
+    "created_at": "2026-06-23T10:40:25Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00455",
+    "user_id": "USR-23453",
+    "interaction_text": "Your mobile app freezes on the loading screen after the latest iOS update.",
+    "created_at": "2026-06-23T11:35:35Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00432",
+    "user_id": "USR-23462",
+    "interaction_text": "Hello, Why am I being charged sales tax? My organization is tax-exempt and I provided documentation.",
+    "created_at": "2026-06-23T12:19:10Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00309",
+    "user_id": "USR-90125",
+    "interaction_text": "Hey there, Cancel my account. The new UI redesign made the product unusable for my workflow. Terrible decision. Looking forward to your response.",
+    "created_at": "2026-06-23T13:22:22Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00477",
+    "user_id": "USR-30889",
+    "interaction_text": "How do I configure custom roles and permissions for different departments in my org?",
+    "created_at": "2026-06-23T13:25:05Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00402",
+    "user_id": "USR-82923",
+    "interaction_text": "Is there a way to export all my historical data before my contract renewal date? Looking forward to your response.",
+    "created_at": "2026-06-23T13:54:17Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00341",
+    "user_id": "USR-64451",
+    "interaction_text": "Hello, I'm interested in your partnership program. Who should I contact for more details?",
+    "created_at": "2026-06-23T14:05:40Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00049",
+    "user_id": "USR-52753",
+    "interaction_text": "Hello, Can I transfer ownership of my account to a colleague who is taking over my role? Looking forward to your response.",
+    "created_at": "2026-06-23T14:35:08Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00059",
+    "user_id": "USR-40311",
+    "interaction_text": "Is there a way to export all my historical data before my contract renewal date?",
+    "created_at": "2026-06-23T14:45:13Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00391",
+    "user_id": "USR-34901",
+    "interaction_text": "Hey there, Can you explain why my monthly bill increased from $19 to $39 without any notification? Thanks.",
+    "created_at": "2026-06-23T14:46:59Z",
+    "channel": "phone"
+  }
+]

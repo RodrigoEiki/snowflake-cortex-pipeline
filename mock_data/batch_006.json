@@ -1,0 +1,142 @@
+[
+  {
+    "ticket_id": "TKT-00195",
+    "user_id": "USR-44116",
+    "interaction_text": "Automated backups haven't run in 3 days. The last backup status shows 'unknown error'. Please help.",
+    "created_at": "2026-06-18T11:39:18Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00295",
+    "user_id": "USR-13527",
+    "interaction_text": "What regions are your data centers located in? We have GDPR requirements for EU data residency.",
+    "created_at": "2026-06-18T11:45:13Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00269",
+    "user_id": "USR-94108",
+    "interaction_text": "Hello, What's the recommended approach for migrating from your legacy v1 API to v2? This is urgent.",
+    "created_at": "2026-06-18T12:10:46Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00406",
+    "user_id": "USR-16460",
+    "interaction_text": "Hey there, The drag-and-drop interface doesn't work at all in Firefox. Only Chrome seems supported. Thanks.",
+    "created_at": "2026-06-18T12:17:57Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00264",
+    "user_id": "USR-41797",
+    "interaction_text": "I need to update my payment method to a new Mastercard but your portal keeps erroring out. This is urgent.",
+    "created_at": "2026-06-18T13:13:25Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00439",
+    "user_id": "USR-77054",
+    "interaction_text": "Good morning, I demand to cancel and get a refund for this month. Your support team has ignored me for 2 weeks straight.",
+    "created_at": "2026-06-18T13:18:07Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00222",
+    "user_id": "USR-92447",
+    "interaction_text": "Cancel my account. The new UI redesign made the product unusable for my workflow. Terrible decision.",
+    "created_at": "2026-06-18T13:53:24Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00121",
+    "user_id": "USR-98647",
+    "interaction_text": "The API endpoint /v2/users returns a 403 error even though my token has admin permissions. Thanks.",
+    "created_at": "2026-06-18T14:25:54Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00346",
+    "user_id": "USR-26637",
+    "interaction_text": "How does the API rate limiting work? We're planning to scale our integration significantly. Regards.",
+    "created_at": "2026-06-18T15:17:46Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00464",
+    "user_id": "USR-51144",
+    "interaction_text": "Hello, The auto-renewal charged my credit card without sending the 30-day advance notice email.",
+    "created_at": "2026-06-18T15:35:40Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00139",
+    "user_id": "USR-22656",
+    "interaction_text": "I see an unauthorized charge of $49.99 on my bank statement from your company. I never approved this. Looking forward to your response.",
+    "created_at": "2026-06-18T15:51:08Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00070",
+    "user_id": "USR-23356",
+    "interaction_text": "Two-factor authentication codes from the authenticator app are always rejected as expired. Thanks.",
+    "created_at": "2026-06-18T15:54:43Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00332",
+    "user_id": "USR-21708",
+    "interaction_text": "Hi, I see an unauthorized charge of $49.99 on my bank statement from your company. I never approved this. Looking forward to your response.",
+    "created_at": "2026-06-18T16:06:20Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00317",
+    "user_id": "USR-23423",
+    "interaction_text": "Hi, What happens to my data if I downgrade from enterprise to the free tier? Looking forward to your response.",
+    "created_at": "2026-06-18T16:48:15Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00109",
+    "user_id": "USR-92155",
+    "interaction_text": "Good morning, We're considering your platform for a 500-person rollout. Is there a volume licensing option? Regards.",
+    "created_at": "2026-06-18T18:31:55Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00466",
+    "user_id": "USR-98374",
+    "interaction_text": "I want to cancel. Honestly disappointed - the features promised on the roadmap never materialized. Looking forward to your response.",
+    "created_at": "2026-06-18T18:34:18Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00381",
+    "user_id": "USR-83659",
+    "interaction_text": "Hey there, Is there a sandbox environment available for testing our integration before going to production?",
+    "created_at": "2026-06-18T18:39:50Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00343",
+    "user_id": "USR-67342",
+    "interaction_text": "The drag-and-drop interface doesn't work at all in Firefox. Only Chrome seems supported. Please help.",
+    "created_at": "2026-06-18T20:15:03Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00082",
+    "user_id": "USR-48290",
+    "interaction_text": "My PayPal payment failed but your system shows it as successful. I need this resolved ASAP.",
+    "created_at": "2026-06-18T20:40:55Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00233",
+    "user_id": "USR-47409",
+    "interaction_text": "Hello, Two-factor authentication codes from the authenticator app are always rejected as expired. Regards.",
+    "created_at": "2026-06-19T04:49:05Z",
+    "channel": "phone"
+  }
+]

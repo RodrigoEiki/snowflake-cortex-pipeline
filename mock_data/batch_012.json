@@ -1,0 +1,142 @@
+[
+  {
+    "ticket_id": "TKT-00133",
+    "user_id": "USR-57453",
+    "interaction_text": "The API endpoint /v2/users returns a 403 error even though my token has admin permissions. This is urgent.",
+    "created_at": "2026-06-21T13:28:32Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00163",
+    "user_id": "USR-22387",
+    "interaction_text": "What's the recommended approach for migrating from your legacy v1 API to v2? Regards.",
+    "created_at": "2026-06-21T14:18:16Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00038",
+    "user_id": "USR-67912",
+    "interaction_text": "Hello, I requested a refund two weeks ago and still haven't received it back to my Visa card.",
+    "created_at": "2026-06-21T14:35:00Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00450",
+    "user_id": "USR-78039",
+    "interaction_text": "Hi, I want to cancel my account immediately. Your service has been absolutely terrible and I'm done wasting my money. Regards.",
+    "created_at": "2026-06-21T14:39:06Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00398",
+    "user_id": "USR-64870",
+    "interaction_text": "Good morning, My PayPal payment failed but your system shows it as successful. I need this resolved ASAP.",
+    "created_at": "2026-06-21T14:59:30Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00472",
+    "user_id": "USR-87120",
+    "interaction_text": "Hi, Your system accepted my coupon code but didn't apply the 30% discount to my PayPal charge. Regards.",
+    "created_at": "2026-06-21T15:12:49Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00282",
+    "user_id": "USR-20279",
+    "interaction_text": "Good morning, What's the recommended approach for migrating from your legacy v1 API to v2?",
+    "created_at": "2026-06-21T15:22:03Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00085",
+    "user_id": "USR-25525",
+    "interaction_text": "Can I transfer ownership of my account to a colleague who is taking over my role? Thanks.",
+    "created_at": "2026-06-21T15:38:38Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00420",
+    "user_id": "USR-29651",
+    "interaction_text": "Hello, How does the API rate limiting work? We're planning to scale our integration significantly. Thanks.",
+    "created_at": "2026-06-21T15:57:03Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00026",
+    "user_id": "USR-95477",
+    "interaction_text": "Automated backups haven't run in 3 days. The last backup status shows 'unknown error'.",
+    "created_at": "2026-06-21T16:05:59Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00050",
+    "user_id": "USR-63225",
+    "interaction_text": "The drag-and-drop interface doesn't work at all in Firefox. Only Chrome seems supported. Please help.",
+    "created_at": "2026-06-21T16:19:18Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00481",
+    "user_id": "USR-59146",
+    "interaction_text": "Webhook notifications are arriving with 4-hour delays making our automation pipeline useless.",
+    "created_at": "2026-06-21T16:28:31Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00350",
+    "user_id": "USR-14635",
+    "interaction_text": "The drag-and-drop interface doesn't work at all in Firefox. Only Chrome seems supported.",
+    "created_at": "2026-06-21T16:45:47Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00267",
+    "user_id": "USR-44180",
+    "interaction_text": "I want out. Your product used to be good but now it's bloated, slow, and overpriced. Cancel immediately.",
+    "created_at": "2026-06-21T19:37:46Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00227",
+    "user_id": "USR-55718",
+    "interaction_text": "Hey there, Cancel my account. The new UI redesign made the product unusable for my workflow. Terrible decision. This is urgent.",
+    "created_at": "2026-06-21T19:50:46Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00159",
+    "user_id": "USR-86064",
+    "interaction_text": "Good morning, I see an unauthorized charge of $49.99 on my bank statement from your company. I never approved this. This is urgent.",
+    "created_at": "2026-06-21T20:47:57Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00106",
+    "user_id": "USR-26547",
+    "interaction_text": "File uploads fail silently when the file size exceeds 5MB. No error message is shown.",
+    "created_at": "2026-06-21T21:21:55Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00248",
+    "user_id": "USR-18357",
+    "interaction_text": "Good morning, Cancel my subscription right now. I've been a customer for 3 years and the quality has gone completely downhill. Regards.",
+    "created_at": "2026-06-21T23:59:57Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00353",
+    "user_id": "USR-82494",
+    "interaction_text": "Hey there, Can I transfer ownership of my account to a colleague who is taking over my role?",
+    "created_at": "2026-06-22T00:12:18Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00461",
+    "user_id": "USR-27647",
+    "interaction_text": "Your system accepted my coupon code but didn't apply the 30% discount to my PayPal charge.",
+    "created_at": "2026-06-22T00:47:03Z",
+    "channel": "phone"
+  }
+]

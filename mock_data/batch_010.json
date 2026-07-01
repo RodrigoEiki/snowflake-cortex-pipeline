@@ -1,0 +1,142 @@
+[
+  {
+    "ticket_id": "TKT-00320",
+    "user_id": "USR-46842",
+    "interaction_text": "Hey there, What's the process for adding new team members to our organization account?",
+    "created_at": "2026-06-20T12:20:45Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00433",
+    "user_id": "USR-78195",
+    "interaction_text": "Hello, Can I transfer ownership of my account to a colleague who is taking over my role? This is urgent.",
+    "created_at": "2026-06-20T12:27:56Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00179",
+    "user_id": "USR-75513",
+    "interaction_text": "I need to cancel due to budget cuts. Your pricing tier doesn't offer anything suitable for small teams anymore.",
+    "created_at": "2026-06-20T12:40:32Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00275",
+    "user_id": "USR-35156",
+    "interaction_text": "How do I configure custom roles and permissions for different departments in my org? Thanks.",
+    "created_at": "2026-06-20T12:52:22Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00063",
+    "user_id": "USR-26728",
+    "interaction_text": "Please process my cancellation. I've submitted three tickets about the same bug with zero resolution. This is urgent.",
+    "created_at": "2026-06-20T12:58:25Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00084",
+    "user_id": "USR-19710",
+    "interaction_text": "Good morning, I see an unauthorized charge of $49.99 on my bank statement from your company. I never approved this. This is urgent.",
+    "created_at": "2026-06-20T14:03:09Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00408",
+    "user_id": "USR-64627",
+    "interaction_text": "Hey there, Your system accepted my coupon code but didn't apply the 30% discount to my PayPal charge. Please help.",
+    "created_at": "2026-06-20T14:12:28Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00108",
+    "user_id": "USR-54375",
+    "interaction_text": "Is there a way to export all my historical data before my contract renewal date? Please help.",
+    "created_at": "2026-06-20T14:41:05Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00272",
+    "user_id": "USR-17923",
+    "interaction_text": "The auto-renewal charged my credit card without sending the 30-day advance notice email. Regards.",
+    "created_at": "2026-06-20T14:59:39Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00230",
+    "user_id": "USR-24316",
+    "interaction_text": "Hello, I'm disputing the overage charges on my account. The usage meter must be broken.",
+    "created_at": "2026-06-20T15:15:15Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00205",
+    "user_id": "USR-96341",
+    "interaction_text": "The search functionality returns zero results for queries that definitely have matches.",
+    "created_at": "2026-06-20T15:38:21Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00256",
+    "user_id": "USR-85690",
+    "interaction_text": "Hi, I cancelled my subscription last month but was still charged this month on my debit card. Regards.",
+    "created_at": "2026-06-20T15:52:20Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00117",
+    "user_id": "USR-40162",
+    "interaction_text": "My PayPal payment failed but your system shows it as successful. I need this resolved ASAP. Please help.",
+    "created_at": "2026-06-20T16:14:40Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00268",
+    "user_id": "USR-59786",
+    "interaction_text": "Hey there, I need to update my payment method to a new Mastercard but your portal keeps erroring out. Thanks.",
+    "created_at": "2026-06-20T16:31:35Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00469",
+    "user_id": "USR-23432",
+    "interaction_text": "Hey there, What's the process for adding new team members to our organization account? This is urgent.",
+    "created_at": "2026-06-20T17:47:35Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00238",
+    "user_id": "USR-33002",
+    "interaction_text": "Hello, My corporate credit card was billed for a personal account. I need a refund to the Amex ending in 4521. Thanks.",
+    "created_at": "2026-06-20T17:57:25Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00046",
+    "user_id": "USR-67199",
+    "interaction_text": "Hey there, Payment via wire transfer was sent 5 days ago but my account still shows as past due. Regards.",
+    "created_at": "2026-06-20T22:07:24Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00033",
+    "user_id": "USR-91416",
+    "interaction_text": "Is there a way to export all my historical data before my contract renewal date? This is urgent.",
+    "created_at": "2026-06-20T23:04:34Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00188",
+    "user_id": "USR-66440",
+    "interaction_text": "Good morning, I see an unauthorized charge of $49.99 on my bank statement from your company. I never approved this.",
+    "created_at": "2026-06-20T23:11:34Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00103",
+    "user_id": "USR-86931",
+    "interaction_text": "Hello, I was charged twice on my credit card for the same subscription renewal. Please refund the duplicate charge immediately. Please help.",
+    "created_at": "2026-06-20T23:31:55Z",
+    "channel": "email"
+  }
+]

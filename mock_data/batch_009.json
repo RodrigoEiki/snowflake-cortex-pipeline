@@ -1,0 +1,142 @@
+[
+  {
+    "ticket_id": "TKT-00095",
+    "user_id": "USR-47777",
+    "interaction_text": "Good morning, What's the recommended approach for migrating from your legacy v1 API to v2? This is urgent.",
+    "created_at": "2026-06-19T20:52:48Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00270",
+    "user_id": "USR-81058",
+    "interaction_text": "I'm disputing the overage charges on my account. The usage meter must be broken.",
+    "created_at": "2026-06-19T21:33:02Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00418",
+    "user_id": "USR-77045",
+    "interaction_text": "I'm interested in your partnership program. Who should I contact for more details?",
+    "created_at": "2026-06-19T21:53:23Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00428",
+    "user_id": "USR-53598",
+    "interaction_text": "Your billing system charged my expired credit card somehow. How is that even possible? This is urgent.",
+    "created_at": "2026-06-19T23:20:40Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00371",
+    "user_id": "USR-42656",
+    "interaction_text": "Hi, Memory usage spikes to 8GB when opening the analytics page with more than 1000 rows.",
+    "created_at": "2026-06-19T23:34:50Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00448",
+    "user_id": "USR-57002",
+    "interaction_text": "The dark mode toggle breaks the CSS layout on every page. Text becomes invisible. Looking forward to your response.",
+    "created_at": "2026-06-20T02:43:56Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00436",
+    "user_id": "USR-80088",
+    "interaction_text": "Good morning, Cancel my subscription right now. I've been a customer for 3 years and the quality has gone completely downhill. Please help.",
+    "created_at": "2026-06-20T03:03:42Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00344",
+    "user_id": "USR-90254",
+    "interaction_text": "Payment via wire transfer was sent 5 days ago but my account still shows as past due. This is urgent.",
+    "created_at": "2026-06-20T03:42:47Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00340",
+    "user_id": "USR-12187",
+    "interaction_text": "The search functionality returns zero results for queries that definitely have matches.",
+    "created_at": "2026-06-20T04:16:13Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00030",
+    "user_id": "USR-18981",
+    "interaction_text": "The auto-renewal charged my credit card without sending the 30-day advance notice email.",
+    "created_at": "2026-06-20T04:55:15Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00067",
+    "user_id": "USR-12671",
+    "interaction_text": "Hi, I was charged twice on my credit card for the same subscription renewal. Please refund the duplicate charge immediately. Thanks.",
+    "created_at": "2026-06-20T07:08:30Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00326",
+    "user_id": "USR-81737",
+    "interaction_text": "Hello, The integration with Slack stopped working after you changed your OAuth flow last week. Regards.",
+    "created_at": "2026-06-20T07:54:31Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00036",
+    "user_id": "USR-46930",
+    "interaction_text": "Can you explain why my monthly bill increased from $19 to $39 without any notification? Please help.",
+    "created_at": "2026-06-20T08:21:13Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00276",
+    "user_id": "USR-70161",
+    "interaction_text": "Hey there, Is there a way to export all my historical data before my contract renewal date? Looking forward to your response.",
+    "created_at": "2026-06-20T09:44:14Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00445",
+    "user_id": "USR-67372",
+    "interaction_text": "Hey there, Can you confirm whether your service is SOC 2 Type II compliant? We need this for our vendor assessment. Regards.",
+    "created_at": "2026-06-20T09:46:05Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00366",
+    "user_id": "USR-86326",
+    "interaction_text": "Hey there, I upgraded my plan mid-cycle but was charged the full amount instead of a prorated fee.",
+    "created_at": "2026-06-20T09:52:04Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00003",
+    "user_id": "USR-68878",
+    "interaction_text": "Good morning, I'm disputing the overage charges on my account. The usage meter must be broken. Thanks.",
+    "created_at": "2026-06-20T09:55:00Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00180",
+    "user_id": "USR-10205",
+    "interaction_text": "Hello, I requested a refund two weeks ago and still haven't received it back to my Visa card. Looking forward to your response.",
+    "created_at": "2026-06-20T10:36:26Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00435",
+    "user_id": "USR-12872",
+    "interaction_text": "I was promised a promotional rate of $9.99/month but I'm being charged the full $29.99. Thanks.",
+    "created_at": "2026-06-20T12:07:23Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00141",
+    "user_id": "USR-23579",
+    "interaction_text": "Hello, I cancelled my subscription last month but was still charged this month on my debit card. Regards.",
+    "created_at": "2026-06-20T12:09:42Z",
+    "channel": "chat"
+  }
+]

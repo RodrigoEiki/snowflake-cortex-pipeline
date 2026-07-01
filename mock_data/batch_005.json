@@ -1,0 +1,142 @@
+[
+  {
+    "ticket_id": "TKT-00327",
+    "user_id": "USR-92074",
+    "interaction_text": "What's the process for adding new team members to our organization account?",
+    "created_at": "2026-06-17T16:01:07Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00228",
+    "user_id": "USR-55237",
+    "interaction_text": "Good morning, I'm disputing the overage charges on my account. The usage meter must be broken. Looking forward to your response.",
+    "created_at": "2026-06-17T16:18:02Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00102",
+    "user_id": "USR-46208",
+    "interaction_text": "How do I configure custom roles and permissions for different departments in my org?",
+    "created_at": "2026-06-17T16:26:21Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00089",
+    "user_id": "USR-44675",
+    "interaction_text": "Your system accepted my coupon code but didn't apply the 30% discount to my PayPal charge. Thanks.",
+    "created_at": "2026-06-17T16:37:42Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00470",
+    "user_id": "USR-76967",
+    "interaction_text": "Good morning, Requesting immediate account termination. Your security breach exposed my clients' data and I cannot trust you. Thanks.",
+    "created_at": "2026-06-17T16:44:18Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00041",
+    "user_id": "USR-31299",
+    "interaction_text": "Can you provide documentation on your webhook payload format for order events? Thanks.",
+    "created_at": "2026-06-17T16:56:26Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00388",
+    "user_id": "USR-19661",
+    "interaction_text": "I want out. Your product used to be good but now it's bloated, slow, and overpriced. Cancel immediately. This is urgent.",
+    "created_at": "2026-06-17T17:18:01Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00016",
+    "user_id": "USR-80697",
+    "interaction_text": "Hey there, I demand to cancel and get a refund for this month. Your support team has ignored me for 2 weeks straight.",
+    "created_at": "2026-06-17T19:58:00Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00221",
+    "user_id": "USR-95929",
+    "interaction_text": "Can you explain how the enterprise plan differs from the business plan? I'm evaluating options for my team. Please help.",
+    "created_at": "2026-06-17T22:37:36Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00110",
+    "user_id": "USR-39817",
+    "interaction_text": "Hi, I see an unauthorized charge of $49.99 on my bank statement from your company. I never approved this. Please help.",
+    "created_at": "2026-06-18T06:06:48Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00307",
+    "user_id": "USR-10583",
+    "interaction_text": "Good morning, What happens to my data if I downgrade from enterprise to the free tier? Looking forward to your response.",
+    "created_at": "2026-06-18T08:17:48Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00378",
+    "user_id": "USR-54663",
+    "interaction_text": "Hi, The integration with Slack stopped working after you changed your OAuth flow last week.",
+    "created_at": "2026-06-18T08:51:54Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00058",
+    "user_id": "USR-20155",
+    "interaction_text": "Hello, Data sync between mobile and desktop shows different values for the same metrics. This is urgent.",
+    "created_at": "2026-06-18T09:17:21Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00091",
+    "user_id": "USR-71433",
+    "interaction_text": "I'm leaving for good. The data loss incident last week was the final straw. Cancel and delete all my data.",
+    "created_at": "2026-06-18T09:25:17Z",
+    "channel": "phone"
+  },
+  {
+    "ticket_id": "TKT-00019",
+    "user_id": "USR-36365",
+    "interaction_text": "Hi, Memory usage spikes to 8GB when opening the analytics page with more than 1000 rows.",
+    "created_at": "2026-06-18T09:42:41Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00092",
+    "user_id": "USR-66626",
+    "interaction_text": "The dark mode toggle breaks the CSS layout on every page. Text becomes invisible.",
+    "created_at": "2026-06-18T10:16:01Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00024",
+    "user_id": "USR-62772",
+    "interaction_text": "I can't log into my account. The password reset email never arrives even though I've tried 10 times.",
+    "created_at": "2026-06-18T10:55:06Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00386",
+    "user_id": "USR-67438",
+    "interaction_text": "Can you explain how the enterprise plan differs from the business plan? I'm evaluating options for my team. Looking forward to your response.",
+    "created_at": "2026-06-18T11:10:56Z",
+    "channel": "chat"
+  },
+  {
+    "ticket_id": "TKT-00237",
+    "user_id": "USR-31298",
+    "interaction_text": "Two-factor authentication codes from the authenticator app are always rejected as expired. Regards.",
+    "created_at": "2026-06-18T11:16:45Z",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "TKT-00161",
+    "user_id": "USR-42472",
+    "interaction_text": "Is there a way to export all my historical data before my contract renewal date?",
+    "created_at": "2026-06-18T11:28:33Z",
+    "channel": "phone"
+  }
+]
